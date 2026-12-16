@@ -1,0 +1,392 @@
+<!DOCTYPE html><html lang="zh-Hant"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>成員檔案與虛擬角色 — ONCE &amp; STAY</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="6e3830b1ae86521b===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'twice-magenta': '#FF5FA2',
+        'on-twice-magenta': '#1B0010',
+        'twice-apricot': '#FCC89B',
+        'on-twice-apricot': '#2D1600',
+        'skz-red': '#D91E2A',
+        'on-skz-red': '#FFFFFF',
+        'skz-black': '#141418',
+        'on-skz-black': '#FFFFFF',
+        'skz-white': '#FFFFFF',
+        'on-skz-white': '#141418',
+        'primary': '#B11E66',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#FFD9E3',
+        'on-primary-container': '#3E001F',
+        'secondary': '#7D5632',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FFEEE1',
+        'on-secondary-container': '#2D1600',
+        'tertiary': '#C0001C',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#FFDAD7',
+        'on-tertiary-container': '#410004',
+        'surface': '#FFFBFF',
+        'surface-container-low': '#F7F3F7',
+        'surface-container': '#ECE7EE',
+        'on-surface': '#1B1B1F',
+        'on-surface-variant': '#47464B',
+        'outline': '#78767B',
+        'outline-variant': '#D4CFD6',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '8px',
+        'DEFAULT': '14px',
+        'md': '18px',
+        'lg': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Nunito"', 'sans-serif'],
+        'headline': ['"Nunito"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['22px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'headline-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800&amp;family=Plus+Jakarta+Sans:wght@400;600;700&amp;family=Spline+Sans+Mono:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface">
+  <div class="min-h-screen w-full bg-surface text-on-surface flex flex-col pb-24">
+
+    <!-- Shared Top App Bar -->
+    <header class="sticky top-0 z-30 bg-surface border-b border-outline-variant px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <span class="inline-block w-3 h-3 rounded-full bg-twice-magenta" aria-hidden="true"></span>
+        <span class="inline-block w-3 h-3 rounded-full bg-skz-red" aria-hidden="true"></span>
+        <span data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface tracking-tight">成員圖鑑</span>
+      </div>
+      <div role="tablist" aria-label="選擇團體成員" class="inline-flex p-gutter-xs bg-surface-container-low rounded-full border border-outline-variant">
+        <button type="button" role="tab" aria-selected="true" id="mem-tab-twice" onclick="selectGroup(&#39;twice&#39;)" class="px-gutter-md py-gutter-xs rounded-full bg-twice-magenta text-on-twice-magenta font-label text-label-sm transition-colors duration-state-change">TWICE (9)</button>
+        <button type="button" role="tab" aria-selected="false" id="mem-tab-skz" onclick="selectGroup(&#39;skz&#39;)" class="px-gutter-md py-gutter-xs rounded-full text-on-surface-variant font-label text-label-sm transition-colors duration-state-change">SKZ (8)</button>
+      </div>
+    </header>
+
+    <main class="flex-1 flex flex-col px-gutter-lg py-gutter-lg gap-gutter-lg">
+
+      <!-- Horizontal Member Selector Strip -->
+      <section aria-label="成員快速選擇">
+        <div id="member-chips" class="flex flex-wrap gap-gutter-sm"></div>
+      </section>
+
+      <!-- Active Member Spotlight Card -->
+      <article id="member-detail-card" class="flex flex-col rounded-lg border border-outline-variant overflow-hidden bg-surface">
+        <!-- Color-coded Header Band -->
+        <div id="member-card-header" class="p-gutter-lg bg-twice-apricot text-on-twice-apricot flex items-start justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-md">
+            <div id="m-photo-crop" class="w-16 h-20 rounded-md bg-no-repeat shrink-0 border-2 border-surface bg-surface" role="img" aria-label="成員真實照片"></div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span id="m-group-label" data-design-text-token="label-sm" class="font-label text-label-sm uppercase">TWICE · LOVELY</span>
+              <h1 id="m-name" data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile">林娜璉 NAYEON</h1>
+              <span id="m-role" data-design-text-token="body-sm" class="font-body text-body-sm">領唱 · 中心位 · 大姐</span>
+            </div>
+          </div>
+          <div class="p-gutter-xs rounded-md bg-surface text-on-surface flex flex-col items-center shrink-0 border border-outline-variant">
+            <div id="m-mascot-crop" class="w-14 h-12 rounded-sm bg-no-repeat" role="img" aria-label="代表虛擬人物圖像"></div>
+            <span id="m-mascot" data-design-text-token="label-sm" class="font-label text-label-sm mt-gutter-xs">NAVELY</span>
+          </div>
+        </div>
+
+        <!-- 2-Column Metadata Grid -->
+        <div class="grid grid-cols-2 divide-x divide-y divide-outline-variant border-t border-outline-variant">
+          <div class="p-gutter-md flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">生日</span>
+            <span id="m-birthday" data-design-text-token="title-md" class="font-title text-title-md tabular-nums">1995.09.22</span>
+          </div>
+          <div class="p-gutter-md flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">國籍</span>
+            <span id="m-nation" data-design-text-token="title-md" class="font-title text-title-md">韓國</span>
+          </div>
+          <div class="p-gutter-md flex flex-col gap-gutter-xs col-span-2">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">喜好與個人特色</span>
+            <p id="m-likes" data-design-text-token="body-md" class="font-body text-body-md">喜歡鮭魚、草莓、軟糖與可愛飾品；招牌兔牙微笑極具感染力。</p>
+          </div>
+          <div class="p-gutter-md flex flex-col gap-gutter-xs col-span-2 bg-surface-container-low">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary">代表虛擬人物與出圈重點</span>
+            <p id="m-highlight" data-design-text-token="body-md" class="font-body text-body-md">代表角色 NAVELY（天藍色愛心）。隊內首位 Solo 出道成員，以〈POP!〉手勢舞風靡全球。</p>
+            <a id="m-detail-link" href="../member-detail/MemberDetailProfile.html?group=twice&amp;id=0" class="mt-gutter-xs inline-flex items-center gap-gutter-xs font-label text-label-sm text-primary hover:underline">
+              <span>前往成員個人獨立檔案與經歷</span>
+              <span class="material-symbols-outlined text-body-md">arrow_forward</span>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Full Group Member × Virtual Character Grid -->
+      <section class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between pb-gutter-xs">
+          <h2 id="grid-heading" data-design-text-token="headline-md" class="font-headline text-headline-md">TWICE 全員 × LOVELY 總覽</h2>
+          <span id="grid-count" data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant tabular-nums">9 位成員</span>
+        </div>
+        <img id="mascot-chart-img" src="https://lh3.googleusercontent.com/aida/ALJJyrDmnGmf4snRHj7HGlWBTAhF7wXeyy2Vyp7RfBrp3Sj0iBTs3hd-lSkyn_2pLh3z--RS2prRcaKRvG1ACgreQBcLB0kbJE6DSsHXN919XEQt1YspbzFGRySU6HAcizTaZSDSav8LoekI8EV-NEnHbB7FymBxpJt6FNohsu6Zr-Jb6K45hk5W0cmv4_R0h-_QAbsCq5AbabLlxIaL4oObeUzYVSQlIG5UadWeUnks4uKywJiiF7bGWRKQx47H" alt="TWICE 官方 LOVELY 九位代表虛擬角色" class="w-full rounded-lg border border-outline-variant object-cover bg-surface" data-stitch-original-src="59b41b74412c6d1b===../../uploads/image-6e8d26.png">
+        <div id="member-grid" class="grid grid-cols-2 gap-gutter-md"></div>
+      </section>
+
+    </main>
+
+    <!-- Shared Bottom Navigation Bar -->
+    <nav aria-label="主要導覽" class="fixed bottom-0 inset-x-0 z-40 bg-surface border-t border-outline-variant">
+      <div class="grid grid-cols-4 h-16">
+        <a href="../home-overview/DualGroupHome.html" class="flex flex-col items-center justify-center gap-gutter-xs text-on-surface-variant hover:text-on-surface">
+          <span class="material-symbols-outlined text-headline-md">home</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">總覽</span>
+        </a>
+        <a href="../group-history/GroupHistoryAwards.html" class="flex flex-col items-center justify-center gap-gutter-xs text-on-surface-variant hover:text-on-surface">
+          <span class="material-symbols-outlined text-headline-md">groups</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">團體</span>
+        </a>
+        <a href="../member-profiles/MemberProfilesMascots.html" aria-current="page" class="flex flex-col items-center justify-center gap-gutter-xs text-primary">
+          <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;">face</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">成員</span>
+        </a>
+        <a href="../discography-fanchant/DiscographyFanchant.html" class="flex flex-col items-center justify-center gap-gutter-xs text-on-surface-variant hover:text-on-surface">
+          <span class="material-symbols-outlined text-headline-md">album</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">專輯歌單</span>
+        </a>
+      </div>
+    </nav>
+
+  </div>
+
+  <script data-stitch-original-script="59b41b74412c6d1b===../../uploads/image-6e8d26.png|||0041b16c2ae3d88b===../../uploads/image-2ce53c.png|||59b41b74412c6d1b===../../uploads/image-6e8d26.png|||0041b16c2ae3d88b===../../uploads/image-2ce53c.png|||a489edfb49041564===../../uploads/image-0a50e1.png|||efa4909f8ac912c8===../../uploads/image-8ff0c4.png">
+    const DATA = {
+      twice: [
+        { name: '林娜璉 NAYEON', birth: '1995.09.22', nation: '韓國', role: '領唱 · 中心位 · 大姐', mascot: 'NAVELY (天藍)', likes: '鮭魚、草莓、軟糖、收集可愛小物件', highlight: '隊內首位 Solo 出道，〈POP!〉手勢舞與清新元氣嗓音全球出圈。' },
+        { name: '俞定延 JEONGYEON', birth: '1996.11.01', nation: '韓國', role: '領唱 · 少女心媽媽', mascot: 'JEONGVELY (草綠)', likes: '辣炒年糕、樂高模型、照顧流浪動物', highlight: '短髮 Girl Crush 造型與穩定現場高音，舞台反差魅力十足。' },
+        { name: '平井桃 MOMO', birth: '1996.11.09', nation: '日本 (京都)', role: '主舞 · 副唱', mascot: 'MOVELY (粉紅)', likes: '豬腳、奶油義大利麵、玩偶、睡覺', highlight: 'K-pop 頂級舞擔代表，力量與控制力兼備，MISAMO 成員。' },
+        { name: '湊崎紗夏 SANA', birth: '1996.12.29', nation: '日本 (大阪)', role: '副唱 · 撒嬌擔當', mascot: 'SAVELY (紫羅蘭)', likes: '辣味食物、香水、香氛蠟燭、逛街', highlight: '〈CHEER UP〉「Shy Shy Shy」國民級出圈名場面締造者。' },
+        { name: '朴志效 JIHYO', birth: '1997.02.01', nation: '韓國', role: '隊長 · 主唱', mascot: 'JIVELY (杏桃)', likes: '咖啡、露營、運動健身、散步', highlight: '十年練習生磨練出的爆發力主唱，Solo〈Killin\' Me Good〉展現健康美。' },
+        { name: '名井南 MINA', birth: '1997.03.24', nation: '日本 / 美國', role: '主舞 · 副唱', mascot: 'MIVELY (薄荷綠)', likes: '番茄醬、企鵝周邊、拼圖與電玩', highlight: '11 年芭蕾功底打造優雅「黑天鵝」氣質，橋段獨舞令人驚豔。' },
+        { name: '金多賢 DAHYUN', birth: '1998.05.28', nation: '韓國', role: '領饒舌 · 副唱 · 綜藝感', mascot: 'DAVELY (純白)', likes: '巧克力、彈鋼琴、抓鏡頭', highlight: '「豆腐」白皙膚色與神準找鏡頭能力，綜藝反應超圈粉。' },
+        { name: '孫彩瑛 CHAEYOUNG', birth: '1999.04.23', nation: '韓國', role: '主饒舌 · 副唱', mascot: 'CHAENGVELY (草莓紅)', likes: '畫畫、寫詩、草莓、復古風格', highlight: '創作才女「草莓公主」，多次參與專輯作詞與封面插畫設計。' },
+        { name: '周子瑜 TZUYU', birth: '1999.06.14', nation: '台灣 (台南)', role: '領舞 · 副唱 · 忙內', mascot: 'TZUVELY (寶藍)', likes: '麵包、小狗、射箭、安靜閱讀', highlight: '射箭飄髮名場面全球爆紅，2024 年以〈Run Away〉正式 Solo 出道。' }
+      ],
+      skz: [
+        { name: '方燦 Bang Chan', birth: '1997.10.03', nation: '澳洲 / 韓國', role: '隊長 · 3RACHA 製作 · 主唱', mascot: 'Wolf Chan (狼)', likes: '作曲編曲、游泳、健身、照顧弟弟', highlight: '親手挑選成員成軍的萬能隊長，《燦尼的房間》直播溫暖無數 STAY。' },
+        { name: '李旻浩 Lee Know', birth: '1998.10.25', nation: '韓國', role: '主舞 · 副唱 · 舞蹈隊長', mascot: 'Leebit (兔子)', likes: '布丁、登山、與三隻愛貓相處', highlight: '舞室舞者出身，神級高音真假音轉換與「四次元毒舌溫柔」反差。' },
+        { name: '徐彰彬 Changbin', birth: '1999.08.11', nation: '韓國', role: '主饒舌 · 3RACHA 製作', mascot: 'DWAEKKI (豬兔)', likes: '重訓健身、收集公仔、寫歌詞', highlight: '暴風高速 Rap 實力震驚全場，私下卻是愛撒嬌的「Jutdae」原則王。' },
+        { name: '黃鉉辰 Hyunjin', birth: '2000.03.20', nation: '韓國', role: '主舞 · 副饒舌 · 視覺', mascot: 'Jiniret (雪貂)', likes: '油畫繪畫、拍照、散步、美式咖啡', highlight: '〈Psycho〉長髮舞台直拍破千萬，舞台表現力與藝術繪畫才華出眾。' },
+        { name: '韓知城 HAN', birth: '2000.09.14', nation: '韓國', role: '全能 ACE · 3RACHA 製作', mascot: 'HAN QUOKKA (短尾矮袋鼠)', likes: '起司蛋糕、看電影、即興創作', highlight: 'Rap、高音主唱、作曲全能「六邊形戰士」，現場即興實力極強。' },
+        { name: '李龍馥 Felix', birth: '2000.09.15', nation: '澳洲', role: '領舞 · 副饒舌', mascot: 'BbokAri (小雞)', likes: '烘焙布朗尼、打電動、公益活動', highlight: '〈神메뉴〉「Cooking like a chef」超低音炮出圈，天使臉孔配惡魔低音。' },
+        { name: '金昇玟 Seungmin', birth: '2000.09.22', nation: '韓國', role: '主唱 · 聽覺擔當', mascot: 'PuppyM (小狗)', likes: '棒球、攝影、吃雞蛋與橘子', highlight: '清澈扎實的「名唱小狗」音色，多首韓劇 OST 與翻唱曲獲高度讚譽。' },
+        { name: '梁精寅 I.N', birth: '2001.02.08', nation: '韓國', role: '副唱 · 忙內 On Top', mascot: 'FoxI.Ny (耳廓狐)', likes: '時尚穿搭、聽演歌、吃麵包', highlight: '從青澀忙內蛻變為時尚寵兒，獨特清亮嗓音與〈Maknae On Top〉爆紅。' }
+      ]
+    };
+
+    let currentGroup = 'twice';
+    let currentIndex = 0;
+
+    function selectGroup(group) {
+      currentGroup = group;
+      currentIndex = 0;
+
+      const tTab = document.getElementById('mem-tab-twice');
+      const sTab = document.getElementById('mem-tab-skz');
+      const mascotImg = document.getElementById('mascot-chart-img');
+      if (group === 'twice') {
+        tTab.className = 'px-gutter-md py-gutter-xs rounded-full bg-twice-magenta text-on-twice-magenta font-label text-label-sm transition-colors duration-state-change';
+        sTab.className = 'px-gutter-md py-gutter-xs rounded-full text-on-surface-variant font-label text-label-sm transition-colors duration-state-change';
+        document.getElementById('grid-heading').textContent = 'TWICE 全員 × LOVELY 總覽';
+        document.getElementById('grid-count').textContent = '9 位成員';
+        mascotImg.src = 'https://lh3.googleusercontent.com/aida/ALJJyrDmnGmf4snRHj7HGlWBTAhF7wXeyy2Vyp7RfBrp3Sj0iBTs3hd-lSkyn_2pLh3z--RS2prRcaKRvG1ACgreQBcLB0kbJE6DSsHXN919XEQt1YspbzFGRySU6HAcizTaZSDSav8LoekI8EV-NEnHbB7FymBxpJt6FNohsu6Zr-Jb6K45hk5W0cmv4_R0h-_QAbsCq5AbabLlxIaL4oObeUzYVSQlIG5UadWeUnks4uKywJiiF7bGWRKQx47H';
+        mascotImg.alt = 'TWICE 官方 LOVELY 九位代表虛擬角色';
+      } else {
+        sTab.className = 'px-gutter-md py-gutter-xs rounded-full bg-skz-red text-on-skz-red font-label text-label-sm transition-colors duration-state-change';
+        tTab.className = 'px-gutter-md py-gutter-xs rounded-full text-on-surface-variant font-label text-label-sm transition-colors duration-state-change';
+        document.getElementById('grid-heading').textContent = 'Stray Kids 全員 × SKZOO 總覽';
+        document.getElementById('grid-count').textContent = '8 位成員';
+        mascotImg.src = 'https://lh3.googleusercontent.com/aida/ALJJyrAvo4035P7wL7bv5iChnLISz-MKVcPO_p_FUfz3hYwCNxTl0dzK2XEzBSK0ma8IJyuBTFiDkRVHWAokvLfwH1exnk0Og1jE4zii-8P-Ca71jklPLUnH8yOarOdc2y4pJhos3bqQ0cjPL__GuFPouwxUguTR2z7H-eo68bYca_LHxvpzNXb4F3R_U1PN9nQXAPI5bAgwcGMmNojnjUTIOWS8c6CZaqqT9YzHGR6R5x2g83k-IU5kRDB3SThO';
+        mascotImg.alt = 'Stray Kids 官方 SKZOO 八位代表虛擬角色';
+      }
+      try { localStorage.setItem('onceStayGroup', group); } catch (e) {}
+      syncNavLinks(group);
+      renderAll();
+    }
+
+    function syncNavLinks(group) {
+      document.querySelectorAll('nav a').forEach(a => {
+        const base = a.getAttribute('href').split('?')[0];
+        a.setAttribute('href', `${base}?group=${group}`);
+      });
+    }
+
+    function selectMember(idx) {
+      currentIndex = idx;
+      renderAll();
+    }
+
+    const CROP_POS = {
+      twice: ['0% 0%', '50% 0%', '100% 0%', '0% 50%', '50% 50%', '100% 50%', '0% 100%', '50% 100%', '100% 100%'],
+      skz: ['4% 48%', '36% 48%', '68% 48%', '98% 48%', '4% 96%', '36% 96%', '68% 96%', '98% 96%']
+    };
+
+    const PHOTO_POS = {
+      twice: ['0% 0%', '50% 0%', '100% 0%', '0% 50%', '50% 50%', '100% 50%', '0% 100%', '50% 100%', '100% 100%'],
+      skz: ['0% 0%', '33.33% 0%', '66.67% 0%', '100% 0%', '0% 100%', '33.33% 100%', '66.67% 100%', '100% 100%']
+    };
+
+    function renderAll() {
+      const list = DATA[currentGroup];
+      const m = list[currentIndex];
+      const isTwice = currentGroup === 'twice';
+      const mascotSheet = isTwice ? "url('https://lh3.googleusercontent.com/aida/ALJJyrDmnGmf4snRHj7HGlWBTAhF7wXeyy2Vyp7RfBrp3Sj0iBTs3hd-lSkyn_2pLh3z--RS2prRcaKRvG1ACgreQBcLB0kbJE6DSsHXN919XEQt1YspbzFGRySU6HAcizTaZSDSav8LoekI8EV-NEnHbB7FymBxpJt6FNohsu6Zr-Jb6K45hk5W0cmv4_R0h-_QAbsCq5AbabLlxIaL4oObeUzYVSQlIG5UadWeUnks4uKywJiiF7bGWRKQx47H')" : "url('https://lh3.googleusercontent.com/aida/ALJJyrAvo4035P7wL7bv5iChnLISz-MKVcPO_p_FUfz3hYwCNxTl0dzK2XEzBSK0ma8IJyuBTFiDkRVHWAokvLfwH1exnk0Og1jE4zii-8P-Ca71jklPLUnH8yOarOdc2y4pJhos3bqQ0cjPL__GuFPouwxUguTR2z7H-eo68bYca_LHxvpzNXb4F3R_U1PN9nQXAPI5bAgwcGMmNojnjUTIOWS8c6CZaqqT9YzHGR6R5x2g83k-IU5kRDB3SThO')";
+      const mascotSize = isTwice ? '300% 300%' : '400% 270%';
+      const photoSheet = isTwice ? "url('https://lh3.googleusercontent.com/aida/ALJJyrCCtLJRC2Ixk2HLHhQCgT2d7dG0YS9DunqfA2-1AqtC0WRMrDxnveYVdn_9pOYiM8vdk3hiUl79vvU6E6HPra1r2VHmsdJfZ3SNYua03im6lQWeWmcdDAfJ8P70Rot6h6yMk-BcOslYvxKo7-xrsmkC_s5O9JtCRgsdOlpiYxUSddSg4MOOsV3SffHe4PFTNqbHDbXnEqvJ37fdnUqgumKnl5MOg5jJ03fp-y08iDiBtD3aVIsf6EsT3amk')" : "url('https://lh3.googleusercontent.com/aida/ALJJyrA_bDzAB03kGt_jH2Nd2-fGRAUrhXH3XoTenYuvIUTU63LldnKusXTnc7SAfhti5X0jqDvGrNvYe_Fc-ZoTGAiRWzsQnjgybBD9YA6B9srCzaOBiZlHX_8sVJLYOAU0P96g27XKAT5s1b6-VsD5HyaN1yOVtHG34Df5ulbkAQ9GZiqBEjTRktYsJl1IqOD-AaqWBrvJflx0iCYBVslRGhV9Op9jeTAqytEmMnC4yM2R370ixMqbCFrGT9E')";
+      const photoSize = isTwice ? '300% 300%' : '400% 200%';
+
+      // Chips
+      const chipsEl = document.getElementById('member-chips');
+      chipsEl.innerHTML = list.map((item, idx) => {
+        const shortName = item.name.split(' ')[0];
+        const active = idx === currentIndex;
+        const cls = active
+          ? (isTwice
+              ? 'px-gutter-md py-gutter-xs rounded-full bg-twice-magenta text-on-twice-magenta font-label text-label-sm'
+              : 'px-gutter-md py-gutter-xs rounded-full bg-skz-red text-on-skz-red font-label text-label-sm')
+          : 'px-gutter-md py-gutter-xs rounded-full bg-surface-container-low text-on-surface border border-outline-variant font-label text-label-sm';
+        return `<button type="button" onclick="selectMember(${idx})" class="${cls}">${shortName}</button>`;
+      }).join('');
+
+      // Detail Card
+      const headerEl = document.getElementById('member-card-header');
+      headerEl.className = isTwice
+        ? 'p-gutter-lg bg-twice-apricot text-on-twice-apricot flex items-start justify-between gap-gutter-md'
+        : 'p-gutter-lg bg-skz-black text-on-skz-black flex items-start justify-between gap-gutter-md';
+
+      document.getElementById('m-group-label').textContent = isTwice ? 'TWICE · LOVELY 虛擬代表' : 'STRAY KIDS · SKZOO 虛擬代表';
+      document.getElementById('m-name').textContent = m.name;
+      document.getElementById('m-role').textContent = m.role;
+      document.getElementById('m-mascot').textContent = m.mascot.split(' ')[0];
+      const photoCropEl = document.getElementById('m-photo-crop');
+      photoCropEl.style.backgroundImage = photoSheet;
+      photoCropEl.style.backgroundSize = photoSize;
+      photoCropEl.style.backgroundPosition = PHOTO_POS[currentGroup][currentIndex];
+      const cropEl = document.getElementById('m-mascot-crop');
+      cropEl.style.backgroundImage = mascotSheet;
+      cropEl.style.backgroundSize = mascotSize;
+      cropEl.style.backgroundPosition = CROP_POS[currentGroup][currentIndex];
+
+      document.getElementById('m-birthday').textContent = m.birth;
+      document.getElementById('m-nation').textContent = m.nation;
+      document.getElementById('m-likes').textContent = m.likes;
+      document.getElementById('m-highlight').textContent = m.highlight;
+      document.getElementById('m-detail-link').href = `../member-detail/MemberDetailProfile.html?group=${currentGroup}&id=${currentIndex}`;
+
+      // Full Grid
+      const gridEl = document.getElementById('member-grid');
+      gridEl.innerHTML = list.map((item, idx) => {
+        const active = idx === currentIndex;
+        const borderCls = active
+          ? (isTwice ? 'border-2 border-twice-magenta bg-secondary-container text-on-secondary-container' : 'border-2 border-skz-red bg-skz-black text-on-skz-black')
+          : 'border border-outline-variant bg-surface-container-low text-on-surface';
+        return `
+          <button type="button" onclick="selectMember(${idx})" class="text-left p-gutter-md rounded-lg ${borderCls} flex flex-col justify-between gap-gutter-sm overflow-hidden">
+            <div class="flex items-center justify-between gap-gutter-xs w-full">
+              <div class="w-11 h-12 rounded-sm bg-surface bg-no-repeat shrink-0 border border-outline-variant" style="background-image:${photoSheet};background-size:${photoSize};background-position:${PHOTO_POS[currentGroup][idx]};"></div>
+              <div class="w-8 h-7 rounded-sm bg-surface bg-no-repeat shrink-0 border border-outline-variant" style="background-image:${mascotSheet};background-size:${mascotSize};background-position:${CROP_POS[currentGroup][idx]};"></div>
+            </div>
+            <div>
+              <span class="font-label text-label-sm opacity-80 block">${item.mascot.split(' ')[0]}</span>
+              <h3 class="font-title text-title-md mt-gutter-xs">${item.name}</h3>
+            </div>
+            <span class="font-label text-label-sm tabular-nums opacity-80">${item.birth} · ${item.nation}</span>
+          </button>
+        `;
+      }).join('');
+    }
+
+    document.addEventListener('click', function (ev) {
+      const a = ev.target && ev.target.closest ? ev.target.closest('a[href]') : null;
+      if (!a) return;
+      if (currentGroup === 'skz' || currentGroup === 'twice') {
+        try {
+          localStorage.setItem('onceStayGroup', currentGroup);
+          sessionStorage.setItem('onceStayGroup', currentGroup);
+          window.name = 'onceStayGroup=' + currentGroup;
+          document.cookie = 'onceStayGroup=' + currentGroup + '; path=/; max-age=86400';
+        } catch (e) {}
+      }
+    });
+
+    (function initProfilesFromQuery() {
+      try {
+        const p = new URLSearchParams(window.location.search);
+        let g = p.get('group');
+        if (g !== 'skz' && g !== 'twice') {
+          g = localStorage.getItem('onceStayGroup') || sessionStorage.getItem('onceStayGroup');
+        }
+        if (g !== 'skz' && g !== 'twice' && window.name && window.name.indexOf('onceStayGroup=') === 0) {
+          g = window.name.split('=')[1];
+        }
+        if (g !== 'skz' && g !== 'twice') {
+          const cm = document.cookie.match(/(?:^|;\s*)onceStayGroup=(skz|twice)/);
+          if (cm) g = cm[1];
+        }
+        if (g === 'skz') {
+          selectGroup('skz');
+          return;
+        }
+        if (g === 'twice') {
+          selectGroup('twice');
+          return;
+        }
+      } catch (e) {}
+      selectGroup('twice');
+    })();
+  </script>
+
+
+</body></html>

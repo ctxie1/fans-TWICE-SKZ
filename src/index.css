@@ -1,0 +1,159 @@
+@import "tailwindcss";
+
+@theme {
+  --color-twice-magenta: #FF5FA2;
+  --color-on-twice-magenta: #1B0010;
+  --color-twice-apricot: #FCC89B;
+  --color-on-twice-apricot: #2D1600;
+  --color-skz-red: #D91E2A;
+  --color-on-skz-red: #FFFFFF;
+  --color-skz-black: #141418;
+  --color-on-skz-black: #FFFFFF;
+  --color-skz-white: #FFFFFF;
+  --color-on-skz-white: #141418;
+
+  --color-primary: #B11E66;
+  --color-on-primary: #FFFFFF;
+  --color-primary-container: #FFD9E3;
+  --color-on-primary-container: #3E001F;
+  --color-secondary: #7D5632;
+  --color-on-secondary: #FFFFFF;
+  --color-secondary-container: #FFEEE1;
+  --color-on-secondary-container: #2D1600;
+  --color-tertiary: #C0001C;
+  --color-on-tertiary: #FFFFFF;
+  --color-tertiary-container: #FFDAD7;
+  --color-on-tertiary-container: #410004;
+
+  --color-surface: #FFFBFF;
+  --color-surface-container-low: #F7F3F7;
+  --color-surface-container: #ECE7EE;
+  --color-on-surface: #1B1B1F;
+  --color-on-surface-variant: #47464B;
+  --color-outline: #78767B;
+  --color-outline-variant: #D4CFD6;
+  --color-error: #BA1A1A;
+  --color-on-error: #FFFFFF;
+
+  --radius-none: 0px;
+  --radius-sm: 8px;
+  --radius-DEFAULT: 14px;
+  --radius-md: 18px;
+  --radius-lg: 24px;
+  --radius-full: 9999px;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 12px;
+  --spacing-gutter-lg: 16px;
+  --spacing-gutter-xl: 24px;
+  --spacing-section: 32px;
+  --spacing-page-margin: 16px;
+
+  --font-display: "Nunito", "Noto Sans TC", sans-serif;
+  --font-headline: "Nunito", "Noto Sans TC", sans-serif;
+  --font-title: "Plus Jakarta Sans", "Noto Sans TC", sans-serif;
+  --font-body: "Plus Jakarta Sans", "Noto Sans TC", sans-serif;
+  --font-label: "Plus Jakarta Sans", "Noto Sans TC", sans-serif;
+  --font-mono: "Spline Sans Mono", monospace;
+
+  --text-display-lg: 40px;
+  --text-display-lg--line-height: 46px;
+  --text-display-lg--letter-spacing: -0.5px;
+  --text-display-lg--font-weight: 800;
+
+  --text-display-lg-mobile: 28px;
+  --text-display-lg-mobile--line-height: 34px;
+  --text-display-lg-mobile--letter-spacing: -0.25px;
+  --text-display-lg-mobile--font-weight: 800;
+
+  --text-headline-lg: 28px;
+  --text-headline-lg--line-height: 34px;
+  --text-headline-lg--letter-spacing: -0.25px;
+  --text-headline-lg--font-weight: 700;
+
+  --text-headline-lg-mobile: 22px;
+  --text-headline-lg-mobile--line-height: 28px;
+  --text-headline-lg-mobile--letter-spacing: -0.15px;
+  --text-headline-lg-mobile--font-weight: 700;
+
+  --text-headline-md: 18px;
+  --text-headline-md--line-height: 24px;
+  --text-headline-md--letter-spacing: 0px;
+  --text-headline-md--font-weight: 700;
+
+  --text-title-md: 16px;
+  --text-title-md--line-height: 22px;
+  --text-title-md--letter-spacing: 0px;
+  --text-title-md--font-weight: 600;
+
+  --text-body-md: 14px;
+  --text-body-md--line-height: 21px;
+  --text-body-md--letter-spacing: 0px;
+  --text-body-md--font-weight: 400;
+
+  --text-body-sm: 12px;
+  --text-body-sm--line-height: 18px;
+  --text-body-sm--letter-spacing: 0px;
+  --text-body-sm--font-weight: 400;
+
+  --text-label-lg: 14px;
+  --text-label-lg--line-height: 20px;
+  --text-label-lg--letter-spacing: 0.1px;
+  --text-label-lg--font-weight: 600;
+
+  --text-label-sm: 11px;
+  --text-label-sm--line-height: 16px;
+  --text-label-sm--letter-spacing: 0.3px;
+  --text-label-sm--font-weight: 600;
+
+  --transition-duration-state-change: 120ms;
+  --transition-duration-surface-enter: 220ms;
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+@keyframes sim-pulse {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.55;
+    transform: scale(0.97);
+  }
+}
+
+@keyframes sim-blink {
+  0%, 49% {
+    opacity: 1;
+  }
+  50%, 100% {
+    opacity: 0.25;
+  }
+}
+
+.mode-pulse {
+  animation: sim-pulse 1.4s ease-in-out infinite;
+}
+
+.mode-blink {
+  animation: sim-blink 0.55s steps(1, end) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mode-pulse,
+  .mode-blink {
+    animation: none;
+  }
+}

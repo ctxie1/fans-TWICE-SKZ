@@ -1,0 +1,372 @@
+<!DOCTYPE html><html lang="zh-Hant"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>應援手燈變色互動模擬 — ONCE &amp; STAY</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="6e3830b1ae86521b===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'twice-magenta': '#FF5FA2',
+        'on-twice-magenta': '#1B0010',
+        'twice-apricot': '#FCC89B',
+        'on-twice-apricot': '#2D1600',
+        'skz-red': '#D91E2A',
+        'on-skz-red': '#FFFFFF',
+        'skz-black': '#141418',
+        'on-skz-black': '#FFFFFF',
+        'skz-white': '#FFFFFF',
+        'on-skz-white': '#141418',
+        'primary': '#B11E66',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#FFD9E3',
+        'on-primary-container': '#3E001F',
+        'secondary': '#7D5632',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FFEEE1',
+        'on-secondary-container': '#2D1600',
+        'tertiary': '#C0001C',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#FFDAD7',
+        'on-tertiary-container': '#410004',
+        'surface': '#FFFBFF',
+        'surface-container-low': '#F7F3F7',
+        'surface-container': '#ECE7EE',
+        'on-surface': '#1B1B1F',
+        'on-surface-variant': '#47464B',
+        'outline': '#78767B',
+        'outline-variant': '#D4CFD6',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '8px',
+        'DEFAULT': '14px',
+        'md': '18px',
+        'lg': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Nunito"', 'sans-serif'],
+        'headline': ['"Nunito"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['22px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'headline-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800&amp;family=Plus+Jakarta+Sans:wght@400;600;700&amp;family=Spline+Sans+Mono:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    @keyframes sim-pulse { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.45; transform: scale(0.97); } }
+    @keyframes sim-blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0.2; } }
+    .mode-pulse { animation: sim-pulse 1.4s ease-in-out infinite; }
+    .mode-blink { animation: sim-blink 0.55s steps(1, end) infinite; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface">
+  <div class="min-h-screen w-full bg-surface text-on-surface flex flex-col pb-24">
+
+    <!-- Contextual Header -->
+    <header class="sticky top-0 z-30 bg-surface border-b border-outline-variant px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <a href="../home-overview/DualGroupHome.html" aria-label="返回首頁總覽" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-surface-container-low border border-outline-variant text-on-surface hover:bg-surface-container">
+          <span class="material-symbols-outlined text-title-md">arrow_back</span>
+        </a>
+        <span data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface tracking-tight whitespace-nowrap">官方手燈</span>
+      </div>
+      <div role="tablist" aria-label="選擇手燈型號" class="inline-flex p-gutter-xs bg-surface-container-low rounded-full border border-outline-variant shrink-0">
+        <button type="button" role="tab" aria-selected="true" id="sim-tab-twice" onclick="switchStick(&#39;twice&#39;)" class="px-gutter-sm py-gutter-xs rounded-full bg-twice-magenta text-on-twice-magenta font-label text-label-sm whitespace-nowrap transition-colors duration-state-change">CANDYBONG ∞</button>
+        <button type="button" role="tab" aria-selected="false" id="sim-tab-skz" onclick="switchStick(&#39;skz&#39;)" class="px-gutter-sm py-gutter-xs rounded-full text-on-surface-variant font-label text-label-sm whitespace-nowrap transition-colors duration-state-change">Nachimbong</button>
+      </div>
+    </header>
+
+    <main class="flex-1 flex flex-col px-gutter-lg py-gutter-lg gap-gutter-lg">
+
+      <!-- Official Lightstick Showcase -->
+      <section aria-label="官方手燈展示" class="rounded-lg bg-skz-black text-on-skz-black p-gutter-lg flex flex-col items-center gap-gutter-md border border-outline-variant">
+        <div class="w-full flex items-center justify-between">
+          <span id="sim-stage-label" data-design-text-token="label-sm" class="font-label text-label-sm uppercase">TWICE · CANDYBONG ∞</span>
+          <span id="sim-mode-badge" class="px-gutter-sm py-gutter-xs rounded-full bg-twice-magenta text-on-twice-magenta font-label text-label-sm">官方手燈</span>
+        </div>
+
+        <!-- Preview Frame -->
+        <div id="sim-visual-wrap" class="w-48 h-48 rounded-lg bg-skz-black flex items-center justify-center overflow-hidden border border-outline">
+          <div id="sim-twice-crop" class="w-44 h-44 bg-no-repeat rounded-md" style="background-image: url(&#39;https://lh3.googleusercontent.com/aida/ALJJyrDwY4YY5SpTjBaHqMh8SRtMk-6sIqBNcjZ-J6sM6Lt9cdd7R3x2Rarb75hkeXzC9-hy9xFpQwhzMeyu8OWHzr7pa3EvQkKV1WmFzFh1mftQtKgtC__kh0_5saTPez93BQrtA1PtvFSgXo2Ofw_CBTRv8l3sxaKDeF4wh7e72Z1zzkc7xdFSALgRy3hpUahC-ioKkHhW1B9znmPY4koJZ9qX1QGWbXD3OtEKAve54f4jHFUsJj0sQel-hKk&#39;); background-size: cover; background-position: center;" data-stitch-original-style="ac13e1083e69c72e===../../uploads/image-5fafc4.png"></div>
+          <img id="sim-skz-img" src="https://lh3.googleusercontent.com/aida/ALJJyrBtCBrBazrtQAqJpx8-lt8XqwDjFaADta1Ow5hrINr7-SJ09suJNuX7b44qgtW4j9VITsvWds5JhHhJk3Pc0GSSGSXxoqkZBfGSmZkvYee8ngXZOavLaHurDgttlFXC9-aGKbpgxjRgL4IkUKlUrwk5xM1bIco_oMCufVBLNg9PLCgA67XszHv8eAI306ptUDHBYAigxhXNYDUoUoGZP_l4UX3cYkP9FaaVou_Pw3nh3K3hvKbX9YDNmZ_R" alt="Stray Kids Nachimbong v2" class="w-44 h-44 object-contain hidden" data-stitch-original-src="d457ea0b63181f89===../../uploads/image-a6e6d6.png">
+        </div>
+
+        <!-- Active Color Info -->
+        <div class="text-center flex flex-col gap-gutter-xs">
+          <h1 id="sim-active-title" data-design-text-token="headline-md" class="font-headline text-headline-md">官方應援雙色（杏桃 × 洋紅）</h1>
+          <p id="sim-active-sub" data-design-text-token="body-sm" class="font-body text-body-sm opacity-80">點選下方成員應援色卡，查看對應手燈配色</p>
+        </div>
+      </section>
+
+      <!-- TWICE 9-Member Color Selector -->
+      <section id="twice-color-panel" class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between pb-gutter-xs">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md">九位成員應援燈色切換</h2>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant tabular-nums">9 色 + 官方</span>
+        </div>
+
+        <div id="twice-color-buttons" class="grid grid-cols-2 gap-gutter-sm"></div>
+
+        <!-- Official 9-Color Chart Reference -->
+        <div class="flex flex-col gap-gutter-xs pt-gutter-sm">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">CANDYBONG ∞ 官方九色對照表</span>
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrArBumo3cGi783FB-dAeKmC2BWTqrARK0ul6ydBosuKvzv9xoeMq4Epi58DyC5WILfP2qEaIP6hTcmlsdBmqjCe8vPvR8H33lzTLnzxi5tHK0I6eJCMpmmlEapP4R3VlYnqKJcVBphaqcw9-ZygGK-JTsiQ8sSv1GlO3JwdGSj38qQjbY8LUcISQ46xV7h1Dap5J3qnL6qscMBHRXQDKppziDLglSmwcS48CZWWHkbCh1nJ53pMW2oPT5gE" alt="TWICE CANDYBONG ∞ 官方九位成員燈色表" class="w-full rounded-lg border border-outline-variant object-cover" data-stitch-original-src="0b626fb45a0e035a===../../uploads/image-62d9f1.png">
+        </div>
+      </section>
+
+      <!-- Stray Kids Nachimbong Controls -->
+      <section id="skz-color-panel" class="flex flex-col gap-gutter-md hidden">
+        <div class="flex items-center justify-between pb-gutter-xs">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md">Nachimbong v2 應援模式</h2>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">羅盤核心</span>
+        </div>
+
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDfe1L74feKwHnVYZ9N-h6qwGh_VBfO3iqhqEa-EutnPRwIH7lNF_0OeBjWoDm9DNNfn9Nq61d-jd-jwR6O1JvktCah0gFRiJvq-k1hQaPpgqicg_fguGkRYrZZB3s3-9SiZLxPk-RBFn2arIFeffMLjqgG8l3lmBFmAW3MsMI3KQRwjzX5Qh8zyABUwap_cXicGS37qjRq1MjDz-qJoPPYBu_WG0qOfDUFeDxBTIbH-qvwrMKz9AS-tAgwAJ7BB9k" alt="演唱會應援燈海插畫" class="w-full h-28 object-cover rounded-lg border border-outline-variant" data-stitch-original-src="ffbd32fbb22fd6f2===../../images/concert_cheering_crowd.jpg">
+
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <button type="button" onclick="selectSkzPreset(&#39;紅白經典羅盤&#39;, &#39;Stray Kids 官方黑紅白主燈效，指南針指向 STAY&#39;)" class="p-gutter-md rounded-lg bg-skz-red text-on-skz-red text-left flex flex-col gap-gutter-xs">
+            <span class="font-title text-title-md">紅白經典羅盤</span>
+            <span class="font-body text-body-sm">主打歌標準應援</span>
+          </button>
+          <button type="button" onclick="selectSkzPreset(&#39;暗黑搖滾模式&#39;, &#39;高反差純白強光配合〈神메뉴〉重拍節奏&#39;)" class="p-gutter-md rounded-lg bg-skz-black text-on-skz-black text-left flex flex-col gap-gutter-xs">
+            <span class="font-title text-title-md">暗黑重拍模式</span>
+            <span class="font-body text-body-sm">麻辣味曲風專用</span>
+          </button>
+        </div>
+
+        <div class="p-gutter-md rounded-lg bg-surface-container-low border border-outline-variant flex flex-col gap-gutter-xs">
+          <span data-design-text-token="title-md" class="font-title text-title-md">演唱會中控小提示</span>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">進入演唱會場館前，請透過官方 App 綁定座位與藍牙，開演後手燈會隨舞台音樂自動變換紅、白與多色燈效。</p>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Shared Bottom Navigation Bar -->
+    <nav aria-label="主要導覽" class="fixed bottom-0 inset-x-0 z-40 bg-surface border-t border-outline-variant">
+      <div class="grid grid-cols-4 h-16">
+        <a href="../home-overview/DualGroupHome.html" class="flex flex-col items-center justify-center gap-gutter-xs text-on-surface-variant hover:text-on-surface">
+          <span class="material-symbols-outlined text-headline-md">home</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">總覽</span>
+        </a>
+        <a href="../group-history/GroupHistoryAwards.html" class="flex flex-col items-center justify-center gap-gutter-xs text-on-surface-variant hover:text-on-surface">
+          <span class="material-symbols-outlined text-headline-md">groups</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">團體</span>
+        </a>
+        <a href="../member-profiles/MemberProfilesMascots.html" class="flex flex-col items-center justify-center gap-gutter-xs text-on-surface-variant hover:text-on-surface">
+          <span class="material-symbols-outlined text-headline-md">face</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">成員</span>
+        </a>
+        <a href="../discography-fanchant/DiscographyFanchant.html" class="flex flex-col items-center justify-center gap-gutter-xs text-on-surface-variant hover:text-on-surface">
+          <span class="material-symbols-outlined text-headline-md">album</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">專輯歌單</span>
+        </a>
+      </div>
+    </nav>
+
+  </div>
+
+  <script data-stitch-original-script="ac13e1083e69c72e===../../uploads/image-5fafc4.png|||0b626fb45a0e035a===../../uploads/image-62d9f1.png">
+    const TWICE_COLORS = [
+      { id: 'official', name: '官方雙色 (Apricot × Magenta)', colorName: '杏桃色 × 螢光洋紅', hex: '#FF5EA2', pos: null },
+      { id: 'nayeon', name: '林娜璉 NAYEON', colorName: '天藍色 (Sky Blue)', hex: '#49C5F6', pos: '5% 2%' },
+      { id: 'jeongyeon', name: '俞定延 JEONGYEON', colorName: '草綠色 (Yellow Green)', hex: '#B7D332', pos: '50% 2%' },
+      { id: 'momo', name: '平井桃 MOMO', colorName: '粉紅色 (Pink)', hex: '#FF82A3', pos: '95% 2%' },
+      { id: 'sana', name: '湊崎紗夏 SANA', colorName: '紫羅蘭 (Purple)', hex: '#9B6BFF', pos: '5% 47%' },
+      { id: 'jihyo', name: '朴志效 JIHYO', colorName: '杏桃色 (Apricot)', hex: '#FCC89B', pos: '50% 47%' },
+      { id: 'mina', name: '名井南 MINA', colorName: '薄荷綠 (Mint)', hex: '#6CE2C8', pos: '95% 47%' },
+      { id: 'dahyun', name: '金多賢 DAHYUN', colorName: '純白色 (White)', hex: '#FFFFFF', pos: '5% 92%' },
+      { id: 'chaeyoung', name: '孫彩瑛 CHAEYOUNG', colorName: '草莓紅 (Red)', hex: '#E62038', pos: '50% 92%' },
+      { id: 'tzuyu', name: '周子瑜 TZUYU', colorName: '寶藍色 (Blue)', hex: '#2F7CF6', pos: '95% 92%' }
+    ];
+
+    let activeStick = 'twice';
+    let activeTwiceIdx = 0;
+
+    function switchStick(stick) {
+      activeStick = stick;
+      try { localStorage.setItem('onceStayGroup', stick); } catch (e) {}
+      const tTab = document.getElementById('sim-tab-twice');
+      const sTab = document.getElementById('sim-tab-skz');
+      const tPanel = document.getElementById('twice-color-panel');
+      const sPanel = document.getElementById('skz-color-panel');
+      const twiceCrop = document.getElementById('sim-twice-crop');
+      const skzImg = document.getElementById('sim-skz-img');
+      const badge = document.getElementById('sim-mode-badge');
+
+      if (stick === 'twice') {
+        tTab.className = 'px-gutter-sm py-gutter-xs rounded-full bg-twice-magenta text-on-twice-magenta font-label text-label-sm whitespace-nowrap transition-colors duration-state-change';
+        sTab.className = 'px-gutter-sm py-gutter-xs rounded-full text-on-surface-variant font-label text-label-sm whitespace-nowrap transition-colors duration-state-change';
+        tPanel.classList.remove('hidden');
+        sPanel.classList.add('hidden');
+        twiceCrop.classList.remove('hidden');
+        skzImg.classList.add('hidden');
+        document.getElementById('sim-stage-label').textContent = 'TWICE · CANDYBONG ∞';
+        badge.className = 'px-gutter-sm py-gutter-xs rounded-full bg-twice-magenta text-on-twice-magenta font-label text-label-sm';
+        selectTwiceColor(activeTwiceIdx);
+      } else {
+        sTab.className = 'px-gutter-sm py-gutter-xs rounded-full bg-skz-red text-on-skz-red font-label text-label-sm whitespace-nowrap transition-colors duration-state-change';
+        tTab.className = 'px-gutter-sm py-gutter-xs rounded-full text-on-surface-variant font-label text-label-sm whitespace-nowrap transition-colors duration-state-change';
+        sPanel.classList.remove('hidden');
+        tPanel.classList.add('hidden');
+        skzImg.classList.remove('hidden');
+        twiceCrop.classList.add('hidden');
+        document.getElementById('sim-stage-label').textContent = 'STRAY KIDS · NACHIMBONG V2';
+        badge.className = 'px-gutter-sm py-gutter-xs rounded-full bg-skz-red text-on-skz-red font-label text-label-sm';
+        selectSkzPreset('紅白經典羅盤', 'Stray Kids 官方黑紅白主燈效，指南針指向 STAY', '#D51F26');
+      }
+      const backBtn = document.querySelector('a[aria-label="返回首頁總覽"]');
+      if (backBtn) backBtn.setAttribute('href', `../home-overview/DualGroupHome.html?group=${stick}`);
+      document.querySelectorAll('nav a').forEach(a => {
+        const base = a.getAttribute('href').split('?')[0];
+        a.setAttribute('href', `${base}?group=${stick}`);
+      });
+    }
+
+    function applyGlow(hex) {
+      const wrap = document.getElementById('sim-visual-wrap');
+      if (!wrap) return;
+      wrap.style.borderColor = hex;
+      wrap.style.borderWidth = '3px';
+      wrap.style.boxShadow = `0 0 28px ${hex}80`;
+    }
+
+    function selectTwiceColor(idx) {
+      activeTwiceIdx = idx;
+      const item = TWICE_COLORS[idx];
+      const crop = document.getElementById('sim-twice-crop');
+      if (item.pos === null) {
+        crop.style.backgroundImage = "url('https://lh3.googleusercontent.com/aida/ALJJyrDwY4YY5SpTjBaHqMh8SRtMk-6sIqBNcjZ-J6sM6Lt9cdd7R3x2Rarb75hkeXzC9-hy9xFpQwhzMeyu8OWHzr7pa3EvQkKV1WmFzFh1mftQtKgtC__kh0_5saTPez93BQrtA1PtvFSgXo2Ofw_CBTRv8l3sxaKDeF4wh7e72Z1zzkc7xdFSALgRy3hpUahC-ioKkHhW1B9znmPY4koJZ9qX1QGWbXD3OtEKAve54f4jHFUsJj0sQel-hKk')";
+        crop.style.backgroundSize = 'cover';
+        crop.style.backgroundPosition = 'center';
+      } else {
+        crop.style.backgroundImage = "url('https://lh3.googleusercontent.com/aida/ALJJyrArBumo3cGi783FB-dAeKmC2BWTqrARK0ul6ydBosuKvzv9xoeMq4Epi58DyC5WILfP2qEaIP6hTcmlsdBmqjCe8vPvR8H33lzTLnzxi5tHK0I6eJCMpmmlEapP4R3VlYnqKJcVBphaqcw9-ZygGK-JTsiQ8sSv1GlO3JwdGSj38qQjbY8LUcISQ46xV7h1Dap5J3qnL6qscMBHRXQDKppziDLglSmwcS48CZWWHkbCh1nJ53pMW2oPT5gE')";
+        crop.style.backgroundSize = '310% 370%';
+        crop.style.backgroundPosition = item.pos;
+      }
+      applyGlow(item.hex);
+      document.getElementById('sim-active-title').textContent = item.name;
+      document.getElementById('sim-active-sub').textContent = '應援燈色：' + item.colorName;
+      document.getElementById('sim-mode-badge').textContent = item.colorName.split(' ')[0];
+      renderTwiceButtons();
+    }
+
+    function selectSkzPreset(title, sub, hex) {
+      applyGlow(hex || '#D51F26');
+      document.getElementById('sim-active-title').textContent = title;
+      document.getElementById('sim-active-sub').textContent = sub;
+      document.getElementById('sim-mode-badge').textContent = title.slice(0, 4);
+    }
+
+    function renderTwiceButtons() {
+      const container = document.getElementById('twice-color-buttons');
+      container.innerHTML = TWICE_COLORS.map((c, idx) => {
+        const active = idx === activeTwiceIdx;
+        const cls = active
+          ? 'p-gutter-sm rounded-lg bg-twice-magenta text-on-twice-magenta text-left flex flex-col gap-gutter-xs ring-2 ring-twice-magenta'
+          : 'p-gutter-sm rounded-lg bg-surface-container-low border border-outline-variant text-on-surface text-left flex flex-col gap-gutter-xs hover:bg-surface-container';
+        return `
+          <button type="button" onclick="selectTwiceColor(${idx})" class="${cls}">
+            <div class="flex items-center gap-gutter-xs">
+              <span class="inline-block w-3 h-3 rounded-full border border-outline-variant shrink-0" style="background-color: ${c.hex};"></span>
+              <span class="font-title text-title-md">${c.name}</span>
+            </div>
+            <span class="font-label text-label-sm opacity-80">${c.colorName}</span>
+          </button>
+        `;
+      }).join('');
+    }
+
+    renderTwiceButtons();
+    (function initSimFromQuery() {
+      try {
+        const p = new URLSearchParams(window.location.search);
+        let g = p.get('group');
+        if (g !== 'skz' && g !== 'twice') {
+          g = localStorage.getItem('onceStayGroup') || sessionStorage.getItem('onceStayGroup');
+        }
+        if (g !== 'skz' && g !== 'twice' && window.name && window.name.indexOf('onceStayGroup=') === 0) {
+          g = window.name.split('=')[1];
+        }
+        if (g !== 'skz' && g !== 'twice') {
+          const cm = document.cookie.match(/(?:^|;\s*)onceStayGroup=(skz|twice)/);
+          if (cm) g = cm[1];
+        }
+        const c = p.get('color');
+        const m = parseInt(p.get('member'), 10);
+        if (g === 'skz') {
+          localStorage.setItem('onceStayGroup', 'skz');
+          sessionStorage.setItem('onceStayGroup', 'skz');
+          window.name = 'onceStayGroup=skz';
+          document.cookie = 'onceStayGroup=skz; path=/; max-age=86400';
+          switchStick('skz');
+          if (c === 'dark') {
+            selectSkzPreset('暗黑搖滾模式', '高反差純白強光配合〈神메뉴〉重拍節奏', '#FFFFFF');
+          } else {
+            selectSkzPreset('紅白經典羅盤', 'Stray Kids 官方黑紅白主燈效，指南針指向 STAY', '#D51F26');
+          }
+        } else {
+          localStorage.setItem('onceStayGroup', 'twice');
+          sessionStorage.setItem('onceStayGroup', 'twice');
+          window.name = 'onceStayGroup=twice';
+          document.cookie = 'onceStayGroup=twice; path=/; max-age=86400';
+          switchStick('twice');
+          if (c) {
+            const idx = TWICE_COLORS.findIndex(item => item.id === c);
+            if (idx >= 0) selectTwiceColor(idx);
+          } else if (!isNaN(m) && m >= 0 && m < TWICE_COLORS.length - 1) {
+            selectTwiceColor(m + 1);
+          }
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+
+</body></html>

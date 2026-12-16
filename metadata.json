@@ -1,0 +1,6 @@
+{
+  "name": "ONCE × STAY — TWICE & Stray Kids 雙團入坑圖鑑",
+  "description": "TWICE 與 Stray Kids 雙團入坑指南：官方手燈應援色模擬、17 位成員與 LOVELY/SKZOO 虛擬角色圖鑑、歷年大事記、專輯排序與完整中譯歌詞。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

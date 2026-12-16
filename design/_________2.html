@@ -1,0 +1,706 @@
+<!DOCTYPE html><html lang="zh-Hant"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>成員個人檔案詳情 — ONCE &amp; STAY</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="6e3830b1ae86521b===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'twice-magenta': '#FF5FA2',
+        'on-twice-magenta': '#1B0010',
+        'twice-apricot': '#FCC89B',
+        'on-twice-apricot': '#2D1600',
+        'skz-red': '#D91E2A',
+        'on-skz-red': '#FFFFFF',
+        'skz-black': '#141418',
+        'on-skz-black': '#FFFFFF',
+        'skz-white': '#FFFFFF',
+        'on-skz-white': '#141418',
+        'primary': '#B11E66',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#FFD9E3',
+        'on-primary-container': '#3E001F',
+        'secondary': '#7D5632',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FFEEE1',
+        'on-secondary-container': '#2D1600',
+        'tertiary': '#C0001C',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#FFDAD7',
+        'on-tertiary-container': '#410004',
+        'surface': '#FFFBFF',
+        'surface-container-low': '#F7F3F7',
+        'surface-container': '#ECE7EE',
+        'on-surface': '#1B1B1F',
+        'on-surface-variant': '#47464B',
+        'outline': '#78767B',
+        'outline-variant': '#D4CFD6',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '8px',
+        'DEFAULT': '14px',
+        'md': '18px',
+        'lg': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Nunito"', 'sans-serif'],
+        'headline': ['"Nunito"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['22px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'headline-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800&amp;family=Plus+Jakarta+Sans:wght@400;600;700&amp;family=Spline+Sans+Mono:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface">
+  <div class="min-h-screen w-full bg-surface text-on-surface flex flex-col pb-24">
+
+    <!-- Contextual Detail Header -->
+    <header class="sticky top-0 z-30 bg-surface border-b border-outline-variant px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <a href="../member-profiles/MemberProfilesMascots.html" aria-label="返回成員總覽" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-surface-container-low border border-outline-variant text-on-surface hover:bg-surface-container">
+          <span class="material-symbols-outlined text-title-md">arrow_back</span>
+        </a>
+        <span id="hdr-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface tracking-tight">林娜璉 NAYEON</span>
+      </div>
+      <div class="flex items-center gap-gutter-xs">
+        <button type="button" onclick="stepMember(-1)" aria-label="上一位成員" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-surface-container-low border border-outline-variant text-on-surface hover:bg-surface-container">
+          <span class="material-symbols-outlined text-title-md">chevron_left</span>
+        </button>
+        <button type="button" onclick="stepMember(1)" aria-label="下一位成員" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-surface-container-low border border-outline-variant text-on-surface hover:bg-surface-container">
+          <span class="material-symbols-outlined text-title-md">chevron_right</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="flex-1 flex flex-col">
+
+      <!-- Member Quick Switcher Strip -->
+      <section aria-label="切換其他成員" class="px-gutter-lg py-gutter-md bg-surface-container-low border-b border-outline-variant flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant uppercase">快速切換成員</span>
+          <div class="inline-flex gap-gutter-xs">
+            <button type="button" id="sw-twice" onclick="switchDetailGroup(&#39;twice&#39;)" class="px-gutter-sm py-gutter-xs rounded-full bg-twice-magenta text-on-twice-magenta font-label text-label-sm">TWICE</button>
+            <button type="button" id="sw-skz" onclick="switchDetailGroup(&#39;skz&#39;)" class="px-gutter-sm py-gutter-xs rounded-full bg-surface text-on-surface border border-outline-variant font-label text-label-sm">SKZ</button>
+          </div>
+        </div>
+        <div id="detail-member-chips" class="flex flex-wrap gap-gutter-xs"></div>
+      </section>
+
+      <!-- Cute Rounded Hero Identity & Group Photo Strip -->
+      <section class="px-gutter-lg pt-gutter-lg">
+        <div id="detail-hero" class="bg-twice-apricot text-on-twice-apricot rounded-lg overflow-hidden border border-outline-variant">
+          <img id="hero-group-img" src="https://lh3.googleusercontent.com/aida/ALJJyrALfBhxiYRg1gUDN4UgUbDoix8AWQh0fmiYmNXMgFrCZkRqarvymOD67VW1QAjud97r1YaHJ6UtnNVcp1ZGids27F6SljK3ynq_D3_rhbU5rRrZQq43HAHE9H5O_jlbqebtUTQDm4F2kAbQd418EagIURVpvqv7vo0nqeIQJ2JKzFv24Jl43pO6jESefCTxD45xE_nQFAExjG_WZYcFDn1bLKlwUsoQrbOAOkVu5CrV0pyTTiSd1ZFZ_Yc" alt="TWICE 團體合照" class="w-full h-36 object-cover object-top" data-stitch-original-src="b8ce481a3a2f533a===../../uploads/image-bd5eb7.png">
+          <div class="p-gutter-lg flex items-center gap-gutter-md">
+            <div id="d-photo-crop" class="w-20 h-24 rounded-md bg-no-repeat shrink-0 border-2 border-surface bg-surface" role="img" aria-label="成員真實照片"></div>
+            <div class="flex-1 flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <span id="d-group-badge" data-design-text-token="label-sm" class="font-label text-label-sm uppercase">TWICE · NO.1</span>
+                <span id="d-role-pill" class="px-gutter-sm py-gutter-xs rounded-full bg-twice-magenta text-on-twice-magenta font-label text-label-sm">領唱 · 中心位</span>
+              </div>
+              <h1 id="d-name" data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile mt-gutter-xs">林娜璉 NAYEON</h1>
+              <p id="d-kr-name" data-design-text-token="body-sm" class="font-body text-body-sm">임나연 · Lim Na-yeon</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Representative Virtual Character (代表虛擬人物專區) -->
+      <section class="px-gutter-lg pt-gutter-lg">
+        <article class="rounded-lg border border-outline-variant overflow-hidden bg-surface">
+          <div class="px-gutter-md py-gutter-sm bg-surface-container-low border-b border-outline-variant flex items-center justify-between">
+            <span id="d-mascot-type" data-design-text-token="label-sm" class="font-label text-label-sm text-primary uppercase">代表虛擬人物 · LOVELY</span>
+            <span id="d-mascot-color" data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">代表色：天藍色</span>
+          </div>
+          <div class="p-gutter-md flex items-center gap-gutter-md">
+            <!-- Cropped Individual Official Mascot Portrait -->
+            <div id="d-mascot-crop" class="w-28 h-24 rounded-lg border border-outline-variant shrink-0 bg-no-repeat bg-surface" role="img" aria-label="代表虛擬人物圖像"></div>
+            <div class="flex flex-col gap-gutter-xs">
+              <h2 id="d-mascot-name" data-design-text-token="headline-md" class="font-headline text-headline-md">NAVELY</h2>
+              <p id="d-mascot-desc" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant text-pretty">天藍色愛心造型，性格開朗積極、喜歡孩子與閃亮亮的事物。</p>
+              <a id="d-lightstick-link" href="../lightstick-sim/LightstickSimulator.html?group=twice&amp;member=0" class="mt-gutter-xs self-start inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-twice-apricot text-on-twice-apricot font-label text-label-sm">
+                <span class="material-symbols-outlined text-body-sm" aria-hidden="true">flare</span>
+                <span>點亮專屬應援色</span>
+              </a>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- Basic Bio Grid (生日 / 國籍 / 團內擔當 / 喜好) -->
+      <section class="px-gutter-lg pt-gutter-lg">
+        <div class="grid grid-cols-2 divide-x divide-y divide-outline-variant border border-outline-variant rounded-lg bg-surface overflow-hidden">
+          <div class="p-gutter-md flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">生日</span>
+            <span id="d-birth" data-design-text-token="title-md" class="font-title text-title-md tabular-nums">1995.09.22</span>
+          </div>
+          <div class="p-gutter-md flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">國籍</span>
+            <span id="d-nation" data-design-text-token="title-md" class="font-title text-title-md">韓國</span>
+          </div>
+          <div class="p-gutter-md flex flex-col gap-gutter-xs col-span-2">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">團內擔當</span>
+            <span id="d-role-full" data-design-text-token="body-md" class="font-body text-body-md font-semibold">領唱 · 中心位 · 大姐 (偽忙內)</span>
+          </div>
+          <div class="p-gutter-md flex flex-col gap-gutter-xs col-span-2">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">個人喜好與特色</span>
+            <p id="d-likes" data-design-text-token="body-md" class="font-body text-body-md">喜歡鮭魚、草莓、軟糖、收集可愛小物件與喝冰美式；招牌兔牙笑容極具感染力。</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Cute Handwritten-Style Quote Card (可愛手寫風小語卡) -->
+      <section class="px-gutter-lg pt-gutter-lg">
+        <article id="d-quote-card" class="p-gutter-lg rounded-lg border-2 border-dashed border-twice-magenta bg-primary-container text-on-primary-container flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between">
+            <span id="d-quote-badge" data-design-text-token="label-sm" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-surface text-on-surface font-label text-label-sm">
+              <span class="material-symbols-outlined text-body-sm text-primary" aria-hidden="true">favorite</span>
+              <span>給 ONCE 的悄悄話</span>
+            </span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">edit_note</span>
+          </div>
+          <p id="d-quote-text" data-design-text-token="title-md" class="font-title text-title-md italic leading-relaxed">「只要看到 ONCE 的笑容，我就會充滿力量，我們一起走更久吧！」</p>
+          <span id="d-quote-sign" data-design-text-token="label-sm" class="font-label text-label-sm self-end opacity-80">— 林娜璉 NAYEON</span>
+        </article>
+      </section>
+
+      <!-- Iconic Looks & Fan-Favorite Highlights (代表造型盤點 / 安利亮點) -->
+      <section class="px-gutter-lg pt-gutter-lg">
+        <article class="rounded-lg border border-outline-variant overflow-hidden bg-surface">
+          <div class="px-gutter-md py-gutter-sm bg-surface-container-low border-b border-outline-variant flex items-center justify-between">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary uppercase">代表造型盤點 · 安利亮點</span>
+            <span id="d-fancam-tag" class="px-gutter-sm py-gutter-xs rounded-full bg-twice-apricot text-on-twice-apricot font-label text-label-sm">2022 · POP!</span>
+          </div>
+          <div class="p-gutter-md flex items-center gap-gutter-md">
+            <img id="d-fancam-img" src="https://lh3.googleusercontent.com/aida/ALJJyrAZHYtQ17tYfCm78kKREZgyx_6xwY0kbMOP1_eiWHBVYn-2W3JZTXHdH5X0wylK0dlpuQR2aLXuWGSkNYnmQos6Ejt_9PlZ0mNtTnAp7a6GsOd3zhZ7AKlgoJ6hOE-8cyADO24uHzhwMHZ4C7DqT65672adNZLRG44arVTuBAB9vli1mUbZA1Y7pY08jJ7p1bxCNx3egTnljpy-5Pmfv2_hMhpb0_uQfv3KDxNmBOAZmlABf6o-enqfeqQm0j0GFsSaE9I" alt="推薦舞台視覺圖" class="w-24 h-20 rounded-md object-cover shrink-0 border border-outline-variant bg-surface" data-stitch-original-src="ced3f96ae9647c27===../../images/cute_twice_sticker_banner.jpg">
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 id="d-fancam-title" data-design-text-token="title-md" class="font-title text-title-md">〈POP!〉Solo 初舞台直拍</h3>
+              <p id="d-fancam-desc" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">滿分果汁表情管理與清爽現場唱功，看一次就會愛上。</p>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- Viral Highlight & Year-by-Year Personal Milestones -->
+      <section class="px-gutter-lg pt-gutter-lg pb-gutter-lg flex flex-col gap-gutter-md">
+        <div id="d-viral-box" class="p-gutter-md rounded-lg bg-secondary-container text-on-secondary-container flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase">出圈名場面 &amp; 代表作</span>
+          <p id="d-viral" data-design-text-token="body-md" class="font-body text-body-md">隊內首位 Solo 出道成員，2022 年以〈POP!〉手勢舞與清爽果汁美貌席捲全球。</p>
+        </div>
+
+        <h2 data-design-text-token="headline-md" class="font-headline text-headline-md mt-gutter-xs">個人經歷（依年份）</h2>
+        <ol id="d-timeline" class="flex flex-col border-l-2 border-twice-magenta pl-gutter-lg gap-gutter-md ml-gutter-sm"></ol>
+      </section>
+
+    </main>
+
+    <!-- Shared Bottom Navigation Bar -->
+    <nav aria-label="主要導覽" class="fixed bottom-0 inset-x-0 z-40 bg-surface border-t border-outline-variant">
+      <div class="grid grid-cols-4 h-16">
+        <a href="../home-overview/DualGroupHome.html" class="flex flex-col items-center justify-center gap-gutter-xs text-on-surface-variant hover:text-on-surface">
+          <span class="material-symbols-outlined text-headline-md">home</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">總覽</span>
+        </a>
+        <a href="../group-history/GroupHistoryAwards.html" class="flex flex-col items-center justify-center gap-gutter-xs text-on-surface-variant hover:text-on-surface">
+          <span class="material-symbols-outlined text-headline-md">groups</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">團體</span>
+        </a>
+        <a href="../member-profiles/MemberProfilesMascots.html" aria-current="page" class="flex flex-col items-center justify-center gap-gutter-xs text-primary">
+          <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;">face</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">成員</span>
+        </a>
+        <a href="../discography-fanchant/DiscographyFanchant.html" class="flex flex-col items-center justify-center gap-gutter-xs text-on-surface-variant hover:text-on-surface">
+          <span class="material-symbols-outlined text-headline-md">album</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">專輯歌單</span>
+        </a>
+      </div>
+    </nav>
+
+  </div>
+
+  <script data-stitch-original-script="b8ce481a3a2f533a===../../uploads/image-bd5eb7.png|||20c37c5648e73653===../../uploads/image-77e1c7.png|||a489edfb49041564===../../uploads/image-0a50e1.png|||efa4909f8ac912c8===../../uploads/image-8ff0c4.png|||59b41b74412c6d1b===../../uploads/image-6e8d26.png|||0041b16c2ae3d88b===../../uploads/image-2ce53c.png|||ced3f96ae9647c27===../../images/cute_twice_sticker_banner.jpg|||d70cd1d226124349===../../images/cute_skz_sticker_banner.jpg">
+    const MEMBERS = {
+      twice: [
+        {
+          name: '林娜璉 NAYEON', kr: '임나연 · Lim Na-yeon', birth: '1995.09.22', nation: '韓國 (首爾)',
+          roleShort: '領唱 · 中心位', roleFull: '領唱 · 中心位 · 大姐 (偽忙內)',
+          mascot: 'NAVELY', mascotColor: '天藍色 (Sky Blue)', mascotDesc: '性格樂觀積極、喜歡小朋友與閃亮亮的飾品，招牌兔牙微笑超級治癒。',
+          cropPos: '0% 0%',
+          likes: '鮭魚、草莓、軟糖、收集可愛小物與口紅',
+          viral: '隊內首位 Solo 出道成員，〈POP!〉手勢舞與元氣果汁美貌全球出圈。',
+          timeline: [
+            { y: '2015', t: '《SIXTEEN》第一名入選並隨 TWICE 正式出道' },
+            { y: '2022', t: '發行首張個人迷你專輯《IM NAYEON》，主打〈POP!〉爆紅' },
+            { y: '2024', t: '發行迷你二輯《NA》，展現〈ABCD〉成熟唱跳實力' }
+          ]
+        },
+        {
+          name: '俞定延 JEONGYEON', kr: '유정연 · Yoo Jeong-yeon', birth: '1996.11.01', nation: '韓國 (水原)',
+          roleShort: '領唱 · 媽媽擔當', roleFull: '領唱 · 團內溫暖照顧擔當',
+          mascot: 'JEONGVELY', mascotColor: '草綠色 (Yellow Green)', mascotDesc: '愛乾淨又細心照顧成員的草綠色 LOVELY，擁有獨特中性帥氣魅力。',
+          cropPos: '50% 0%',
+          likes: '辣炒年糕、樂高模型、流浪動物志工服務',
+          viral: '出道初期短髮 Girl Crush 造型與穩定高音，舞台反差魅力圈粉無數。',
+          timeline: [
+            { y: '2015', t: '隨 TWICE 出道，憑爽朗短髮造型獲封「Girl Crush 代表」' },
+            { y: '2023', t: '獻唱電影原聲帶〈OXYGEN〉等作品並完成全球體育場巡演' },
+            { y: '2024', t: '主持個人談話網路節目《鑑別師》，展現溫暖幽默主持功力' }
+          ]
+        },
+        {
+          name: '平井桃 MOMO', kr: '모모 · Hirai Momo', birth: '1996.11.09', nation: '日本 (京都)',
+          roleShort: '主舞 · 副唱', roleFull: '主舞 · 副唱 · 舞蹈機器',
+          mascot: 'MOVELY', mascotColor: '粉紅色 (Pink)', mascotDesc: '最熱愛跳舞與美食的粉紅色 LOVELY，舞台上充滿爆發力。',
+          cropPos: '100% 0%',
+          likes: '豬腳、奶油義大利麵、玩偶、睡覺',
+          viral: 'K-pop 頂級女團主舞代表，〈I CAN\'T STOP ME〉與〈MOONLIGHT SUNRISE〉舞蹈實力封神。',
+          timeline: [
+            { y: '2015', t: '以頂尖舞蹈實力入選 TWICE 主舞擔當出道' },
+            { y: '2023', t: '與 Sana、Mina 組成日本小分隊 MISAMO 發行《Masterpiece》' },
+            { y: '2024', t: 'MISAMO 發行迷你二輯《HAUTE COUTURE》並登上日本巨蛋巡演' }
+          ]
+        },
+        {
+          name: '湊崎紗夏 SANA', kr: '사나 · Minatozaki Sana', birth: '1996.12.29', nation: '日本 (大阪)',
+          roleShort: '副唱 · 撒嬌擔當', roleFull: '副唱 · 團隊氣氛製造機',
+          mascot: 'SAVELY', mascotColor: '紫羅蘭 (Purple)', mascotDesc: '天真浪漫又愛笑的紫色 LOVELY，自帶「No Sana No Life」閃耀氣場。',
+          cropPos: '0% 50%',
+          likes: '辣味食物、香水、香氛蠟燭、逛街購物',
+          viral: '2016〈CHEER UP〉「Shy Shy Shy」締造全韓國民級模仿熱潮。',
+          timeline: [
+            { y: '2016', t: '〈CHEER UP〉「Shy Shy Shy」成為 K-pop 史上經典出圈名場面' },
+            { y: '2023', t: 'MISAMO 小分隊出道並擔任多家精品珠寶與美妝品牌大使' },
+            { y: '2024', t: '主持《Sana 的冷訪談》，自然親和力大獲好評' }
+          ]
+        },
+        {
+          name: '朴志效 JIHYO', kr: '박지효 · Park Ji-hyo', birth: '1997.02.01', nation: '韓國 (九里)',
+          roleShort: '隊長 · 主唱', roleFull: '隊長 · 第一主唱 · 舞台靈魂',
+          mascot: 'JIVELY', mascotColor: '杏桃色 (Apricot)', mascotDesc: '最熱愛唱歌、代表 TWICE 應援色之一的杏桃色 LOVELY。',
+          cropPos: '50% 50%',
+          likes: '冰咖啡、露營、重訓健身、戶外散步',
+          viral: '十年練習生累積的鐵肺現場實力與健康陽光微笑，現場麥克風音量永遠最穩。',
+          timeline: [
+            { y: '2015', t: '經歷十年練習生生涯後擔任 TWICE 隊長與主唱出道' },
+            { y: '2023', t: '發行個人首張迷你專輯《ZONE》，主打〈Killin\' Me Good〉' },
+            { y: '2024', t: '在世界各地體育場巡演中以震撼 Solo 舞台圈粉無數' }
+          ]
+        },
+        {
+          name: '名井南 MINA', kr: '미나 · Myoui Mina', birth: '1997.03.24', nation: '日本 / 美國',
+          roleShort: '主舞 · 副唱', roleFull: '主舞 · 副唱 · 優雅黑天鵝',
+          mascot: 'MIVELY', mascotColor: '薄荷綠 (Mint)', mascotDesc: '安靜努力又優雅的薄荷綠 LOVELY，擁有 11 年芭蕾舞底蘊。',
+          cropPos: '100% 50%',
+          likes: '番茄醬、企鵝周邊、拼圖、宅在家打電玩',
+          viral: '〈Feel Special〉與舞台獨舞展現絕美天鵝頸與清冷貴氣氣質。',
+          timeline: [
+            { y: '2015', t: '憑古典芭蕾氣質成為 TWICE 獨特優雅標誌' },
+            { y: '2023', t: '隨 MISAMO 發行《Do not touch》展現高級女神魅力' },
+            { y: '2024', t: 'MISAMO 巨蛋巡演大成功，個人時尚雜誌封面不斷' }
+          ]
+        },
+        {
+          name: '金多賢 DAHYUN', kr: '김다현 · Kim Da-hyun', birth: '1998.05.28', nation: '韓國 (城南)',
+          roleShort: '領饒舌 · 副唱', roleFull: '領饒舌 · 副唱 · 綜藝與作詞才女',
+          mascot: 'DAVELY', mascotColor: '純白色 (White)', mascotDesc: '像豆腐一樣白皙、擅長炒熱氣氛的純白色 LOVELY。',
+          cropPos: '0% 100%',
+          likes: '巧克力、彈鋼琴、抓攝影機鏡頭',
+          viral: '無論距離多遠都能一秒精準鎖定鏡頭的「鏡頭雷達」，綜藝感滿分。',
+          timeline: [
+            { y: '2015', t: '以老鷹舞與白皙「豆腐」外號打開高知名度' },
+            { y: '2020', t: '參與〈QUEEN〉、〈BRING IT BACK〉等多首專輯收錄曲作詞' },
+            { y: '2024', t: '跨足戲劇領域主演電影《妳是我眼中的蘋果》韓版' }
+          ]
+        },
+        {
+          name: '孫彩瑛 CHAEYOUNG', kr: '손채영 · Son Chae-young', birth: '1999.04.23', nation: '韓國 (首爾)',
+          roleShort: '主饒舌 · 副唱', roleFull: '主饒舌 · 副唱 · 創作藝術家',
+          mascot: 'CHAENGVELY', mascotColor: '草莓紅 (Red)', mascotDesc: '熱愛畫畫與草莓的鮮紅色 LOVELY，充滿自由藝術氣息。',
+          cropPos: '50% 100%',
+          likes: '繪畫插畫、寫詩、草莓、復古時尚穿搭',
+          viral: '手繪專輯封面與〈FANCY〉標誌性「草莓公主」Rap 段落。',
+          timeline: [
+            { y: '2015', t: '以主饒舌身分出道，年紀輕輕即展現穩健節奏感' },
+            { y: '2019', t: '親自參與〈STRAWBERRY〉等歌曲作詞與專輯視覺設計' },
+            { y: '2024', t: '成為品牌時尚寵兒並持續發表個人創作歌曲' }
+          ]
+        },
+        {
+          name: '周子瑜 TZUYU', kr: '쯔위 · Chou Tzu-yu', birth: '1999.06.14', nation: '台灣 (台南)',
+          roleShort: '領舞 · 副唱 · 忙內', roleFull: '領舞 · 副唱 · 忙內 · 門面代表',
+          mascot: 'TZUVELY', mascotColor: '寶藍色 (Blue)', mascotDesc: '熱愛奔跑與小狗的寶藍色 LOVELY，溫柔沉穩又帶點呆萌。',
+          cropPos: '100% 100%',
+          likes: '麵包、小狗、射箭、安靜閱讀與公益',
+          viral: '偶像運動會「射箭長髮飄逸」名場面全球瘋傳，盛世美顏代表。',
+          timeline: [
+            { y: '2015', t: '從台南赴韓追夢，成為 TWICE 唯一台灣成員與忙內' },
+            { y: '2016', t: '偶運會射箭慢動作片段在歐美與亞洲社群爆紅' },
+            { y: '2024', t: '發行個人首張迷你專輯《abouTZU》，主打〈Run Away〉Solo 出道' }
+          ]
+        }
+      ],
+      skz: [
+        {
+          name: '方燦 Bang Chan', kr: '방찬 · Christopher Bang', birth: '1997.10.03', nation: '澳洲 / 韓國',
+          roleShort: '隊長 · 製作 · 主唱', roleFull: '隊長 · 3RACHA 製作人 · 主唱 · 領舞',
+          mascot: 'Wolf Chan', mascotColor: '灰藍色 (Wolf Gray)', mascotDesc: '溫暖可靠、時刻守護成員與 STAY 的灰色小狼，代表隊長的大哥風範。',
+          cropPos: '4% 48%',
+          likes: '作曲編曲、游泳、健身、在直播陪粉絲聊天',
+          viral: '親手挑選 8 位成員組成 Stray Kids，《燦尼的房間》直播治癒無數粉絲。',
+          timeline: [
+            { y: '2017', t: '組建製作小分隊 3RACHA 並親自挑選成員參加生存節目' },
+            { y: '2018', t: '以 Stray Kids 隊長身分正式出道，包辦全團核心製作' },
+            { y: '2024', t: '帶領團隊締造 Billboard 200 六連冠並出席 Met Gala' }
+          ]
+        },
+        {
+          name: '李旻浩 Lee Know', kr: '리노 · Lee Min-ho', birth: '1998.10.25', nation: '韓國 (金浦)',
+          roleShort: '主舞 · 副唱', roleFull: '主舞 · 副唱 · 舞蹈隊長',
+          mascot: 'Leebit', mascotColor: '純白色 (Rabbit White)', mascotDesc: '外表軟萌可愛、內心帶點小惡魔調皮反差的白色兔子。',
+          cropPos: '36% 48%',
+          likes: '布丁、登山、照顧三隻愛貓 (Soonie, Doongie, Dori)',
+          viral: 'BTS 伴舞出身的教科書級刀群舞控制力與清亮假音高音。',
+          timeline: [
+            { y: '2018', t: '以 Stray Kids 舞蹈隊長與主舞身分正式出道' },
+            { y: '2021', t: '擔任《Show! 音樂中心》固定主持人展現幽默主持魅力' },
+            { y: '2024', t: '於《ATE》及 dominATE 巡演展現更強大的主唱與獨舞實力' }
+          ]
+        },
+        {
+          name: '徐彰彬 Changbin', kr: '창빈 · Seo Chang-bin', birth: '1999.08.11', nation: '韓國 (龍仁)',
+          roleShort: '主饒舌 · 製作', roleFull: '主饒舌 · 3RACHA 製作人',
+          mascot: 'DWAEKKI', mascotColor: '粉紅色 (Pig-Rabbit Pink)', mascotDesc: '結合小豬與兔子特徵的粉紅角色，台上霸氣、台下超愛撒嬌。',
+          cropPos: '68% 48%',
+          likes: '重訓健身、收集公仔、寫出節奏感爆棚的 Rap',
+          viral: '〈MIRROR〉〈神메뉴〉暴風高速饒舌與私下「Jutdae (原則)」反差萌。',
+          timeline: [
+            { y: '2018', t: '作為 3RACHA 主力詞曲創作者與主饒舌隨團出道' },
+            { y: '2020', t: '創作〈神메뉴〉等爆款主打，奠定 SKZ 獨特重拍風格' },
+            { y: '2023–2024', t: '多次受邀與國際音樂人合作，現場氣場堪稱 K-pop 頂級 Rapper' }
+          ]
+        },
+        {
+          name: '黃鉉辰 Hyunjin', kr: '현진 · Hwang Hyun-jin', birth: '2000.03.20', nation: '韓國 (首爾)',
+          roleShort: '主舞 · 副饒舌', roleFull: '主舞 · 副饒舌 · 舞台表現力擔當',
+          mascot: 'Jiniret', mascotColor: '雪白色 (Ferret White)', mascotDesc: '眼角有標誌性淚痣的白色雪貂，兼具藝術氣質與舞台張力。',
+          cropPos: '98% 48%',
+          likes: '油畫繪畫、攝影拍照、散步、美式咖啡',
+          viral: '2020〈Psycho〉長髮舞台直拍突破千萬觀看，被譽為「舞台藝術家」。',
+          timeline: [
+            { y: '2018', t: '隨 Stray Kids 出道，憑高挑身形與俐落舞姿備受矚目' },
+            { y: '2020', t: '〈Psycho〉特別舞台與〈神메뉴〉直拍全球出圈' },
+            { y: '2023–2024', t: '成為 Versace 全球品牌大使，持續發表自創曲〈Play With Fire〉等作品' }
+          ]
+        },
+        {
+          name: '韓知城 HAN', kr: '한 · Han Ji-sung', birth: '2000.09.14', nation: '韓國 (仁川)',
+          roleShort: '全能 ACE · 製作', roleFull: '全能 ACE · 3RACHA 製作人 · 主唱/Rap',
+          mascot: 'HAN QUOKKA', mascotColor: '焦糖棕 (Quokka Brown)', mascotDesc: '鼓著圓圓臉頰、愛吃起司蛋糕的短尾矮袋鼠，舞台上卻是全能怪物。',
+          cropPos: '4% 96%',
+          likes: '起司蛋糕、看動畫電影、即興寫歌',
+          viral: 'Rap、高音主唱、作曲樣樣精通的「六邊形戰士」，現場即興穩定度驚人。',
+          timeline: [
+            { y: '2018', t: '以 3RACHA 成員兼全能擔當正式出道' },
+            { y: '2021', t: '在《Kingdom》舞台飆出高音與極速 Rap 震撼全網' },
+            { y: '2024', t: '發表多首《SKZ-RECORD》個人原創搖滾與抒情單曲' }
+          ]
+        },
+        {
+          name: '李龍馥 Felix', kr: '필릭스 · Lee Felix', birth: '2000.09.15', nation: '澳洲 (雪梨)',
+          roleShort: '領舞 · 副饒舌', roleFull: '領舞 · 副饒舌 · 洞窟低音擔當',
+          mascot: 'BbokAri', mascotColor: '鵝黃色 (Chick Yellow)', mascotDesc: '帶著可愛雀斑的黃色小雞，總是用最燦爛的笑容融化粉絲。',
+          cropPos: '36% 96%',
+          likes: '烘焙布朗尼餅乾送人、打電動、公益志工',
+          viral: '〈神메뉴〉五秒「Cooking like a chef, I\'m a 5-star Michelin」超低音炮全球爆紅。',
+          timeline: [
+            { y: '2018', t: '從雪梨赴韓追夢並隨 Stray Kids 正式出道' },
+            { y: '2020', t: '憑〈神메뉴〉超反差低音砲成為全球 K-pop 入坑代表人物' },
+            { y: '2023–2024', t: '擔任 Louis Vuitton 品牌大使並走上巴黎時裝週伸展台' }
+          ]
+        },
+        {
+          name: '金昇玟 Seungmin', kr: '승민 · Kim Seung-min', birth: '2000.09.22', nation: '韓國 (首爾)',
+          roleShort: '主唱 · 聽覺擔當', roleFull: '主唱 · 團隊溫柔音色核心',
+          mascot: 'PuppyM', mascotColor: '奶茶色 (Puppy Beige)', mascotDesc: '清澈溫暖、誠實認真的米色小狗，有著「名唱小狗」美譽。',
+          cropPos: '68% 96%',
+          likes: '棒球、底片攝影、吃雞蛋與橘子',
+          viral: '〈海岸村恰恰恰〉OST〈Here Always〉與《Love Poem》舞台清澈美聲圈粉無數。',
+          timeline: [
+            { y: '2018', t: '以主唱身分隨 Stray Kids 出道，穩定Live實力備受肯定' },
+            { y: '2021', t: '演唱《海岸村恰恰恰》OST〈Here Always〉獲高度讚譽' },
+            { y: '2024', t: '擔任 Loewe 品牌相關時尚活動嘉賓，個人翻唱企劃點擊破千萬' }
+          ]
+        },
+        {
+          name: '梁精寅 I.N', kr: '아이엔 · Yang Jeong-in', birth: '2001.02.08', nation: '韓國 (釜山)',
+          roleShort: '副唱 · 忙內', roleFull: '副唱 · 忙內 On Top',
+          mascot: 'FoxI.Ny', mascotColor: '淺粉米 (Fennec Fox)', mascotDesc: '有著笑眼與大耳朵的沙漠耳廓狐，從可愛忙內蛻變為時尚寵兒。',
+          cropPos: '98% 96%',
+          likes: '時尚穿搭、聽韓國演歌 (Trot)、吃麵包',
+          viral: '個人曲〈Maknae On Top〉與獨特清亮嗓音，被哥哥們寵上天的「忙內 On Top」。',
+          timeline: [
+            { y: '2018', t: '以「沙漠狐狸」青澀忙內身分隨團出道' },
+            { y: '2021', t: '發行個人單曲〈Maknae On Top〉MV 展現趣味團魂' },
+            { y: '2024', t: '成為 Bottega Veneta 時裝週焦點並展現成熟舞台魅力' }
+          ]
+        }
+      ]
+    };
+
+    let group = 'twice';
+    let index = 0;
+
+    function initFromParams() {
+      try {
+        const p = new URLSearchParams(window.location.search);
+        let g = p.get('group');
+        if (g !== 'skz' && g !== 'twice') {
+          g = localStorage.getItem('onceStayGroup') || sessionStorage.getItem('onceStayGroup');
+        }
+        if (g !== 'skz' && g !== 'twice' && window.name && window.name.indexOf('onceStayGroup=') === 0) {
+          g = window.name.split('=')[1];
+        }
+        if (g !== 'skz' && g !== 'twice') {
+          const cm = document.cookie.match(/(?:^|;\s*)onceStayGroup=(skz|twice)/);
+          if (cm) g = cm[1];
+        }
+        const id = parseInt(p.get('id'), 10);
+        if (g === 'skz' || g === 'twice') {
+          group = g;
+          localStorage.setItem('onceStayGroup', g);
+          sessionStorage.setItem('onceStayGroup', g);
+          window.name = 'onceStayGroup=' + g;
+          document.cookie = 'onceStayGroup=' + g + '; path=/; max-age=86400';
+        }
+        if (!isNaN(id) && id >= 0 && id < MEMBERS[group].length) index = id;
+      } catch (e) {}
+    }
+
+    function switchDetailGroup(g) {
+      group = g;
+      index = 0;
+      try {
+        localStorage.setItem('onceStayGroup', g);
+        sessionStorage.setItem('onceStayGroup', g);
+        window.name = 'onceStayGroup=' + g;
+        document.cookie = 'onceStayGroup=' + g + '; path=/; max-age=86400';
+      } catch (e) {}
+      renderDetail();
+    }
+
+    function selectDetailMember(idx) {
+      index = idx;
+      renderDetail();
+    }
+
+    function stepMember(delta) {
+      const len = MEMBERS[group].length;
+      index = (index + delta + len) % len;
+      renderDetail();
+    }
+
+    const MEMBER_EXTRAS = {
+      twice: [
+        { quote: '「只要看到 ONCE 的笑容，我就會充滿力量，我們一起走更久吧！」', tag: '2022 · POP! 時期', title: '〈POP!〉糖果甜心蝴蝶結造型', desc: '繽紛亮色緞帶與高馬尾點綴，將招牌果汁美貌與夏日元氣發揮到極致。' },
+        { quote: '「不用刻意完美也沒關係，今天也辛苦你了，要好好吃飯喔！」', tag: '2019 · FANCY 時期', title: '〈FANCY〉俐落短髮與酷甜西裝造型', desc: '打破甜美框架的中性修身剪裁與清冷眼神，展現迷人反差魅力。' },
+        { quote: '「跳舞的時候是最幸福的瞬間，想把這份快樂傳給大家！」', tag: '2020 · 復古迪斯可時期', title: '〈I CAN\'T STOP ME〉復古千金寬肩套裝', desc: '俐落黑髮齊瀏海搭配高腰寬管造型，完美襯托主舞修長線條與氣場。' },
+        { quote: '「No Sana No Life！今天也要像陽光一樣閃閃發亮喔♡」', tag: '2016 · 青春學院時期', title: '〈CHEER UP〉雙馬尾活力啦啦隊造型', desc: '金髮雙馬尾搭配亮眼運動風穿搭，成為 K-pop 史上最經典的可愛名場面。' },
+        { quote: '「只要站在舞台上握緊麥克風，我就會為 ONCE 唱到最後。」', tag: '2023 · Solo 時期', title: '〈Killin\' Me Good〉美式復古皮衣造型', desc: '修身露肩剪裁與陽光健康小麥色光澤，展現自信滿滿的隊長女王氣勢。' },
+        { quote: '「安靜地陪伴在彼此身邊，就是最溫柔的幸福。」', tag: '2019 · Feel Special 時期', title: '〈Feel Special〉金色華麗芭蕾禮服', desc: '典雅低盤髮配細緻珠寶點綴，散發宛如名畫中走出的古典貴氣。' },
+        { quote: '「不管你在哪個角落，我的鏡頭雷達永遠找得到 ONCE！」', tag: '2018 · What is Love? 時期', title: '〈What is Love?〉浪漫童話粉彩洋裝', desc: '白皙膚色搭配粉嫩蕾絲與俏皮髮夾，彷彿從純愛電影走出的精靈。' },
+        { quote: '「照著自己的步調畫出喜歡的顏色，做最真實的自己吧。」', tag: '2019 · FANCY 時期', title: '〈FANCY〉草莓公主撞色潮酷造型', desc: '大膽髮色挑染與個性耳飾，完美詮釋酷甜兼具的藝術家氣質。' },
+        { quote: '「謝謝你們一直都在，我會繼續努力成為讓大家驕傲的子瑜。」', tag: '2024 · Run Away 時期', title: '〈Run Away〉復古黑裙女神造型', desc: '波浪長捲髮搭配修身黑色禮服，將九年淬鍊出的優雅與溫柔展現無遺。' }
+      ],
+      skz: [
+        { quote: '「You make Stray Kids stay！無論何時我們都會是彼此的避風港。」', tag: '2023 · 音樂節時期', title: '〈특 (S-Class)〉無袖機能風隊長戰袍', desc: '俐落黑銀金屬鍊飾與運動剪裁，突顯健碩線條與沉穩可靠的世界級隊長氣場。' },
+        { quote: '「不要忘記吃布丁，今天也要開開心心地度過喔！」', tag: '2021 · 現代韓服時期', title: '〈소리꾼〉改良刺繡現代韓服造型', desc: '結合傳統龍紋刺繡與修身腰封，將古典貴公子氣質與刀群舞張力融為一體。' },
+        { quote: '「只要守住自己的原則，一步步往前走就一定做得到！」', tag: '2020 · 麻辣主廚時期', title: '〈神메뉴〉暗黑街頭工裝背心造型', desc: '多層次皮帶與機能護腕搭配銳利眼神，完美襯托低沉重拍饒舌爆發力。' },
+        { quote: '「舞台對我來說就像畫布，想把最炙熱的情感都畫給 STAY。」', tag: '2020 · 傳奇長髮時期', title: '〈Psycho〉金髮半紮長髮白襯衫造型', desc: '飄逸金髮搭配極簡絲質白襯衫與銀飾，打造出如畫報般的經典藝術視覺。' },
+        { quote: '「沒關係的，所有煩惱交給音樂和起司蛋糕來解決吧！」', tag: '2023 · 搖滾巨蛋時期', title: '〈락 (LALALALA)〉搖滾皮衣與貝雷帽造型', desc: '酷帥鉚釘夾克配上靈動小臉，將叛逆搖滾與少年感完美平衡。' },
+        { quote: '「I\'m a 5-star Michelin！想把親手烤的布朗尼甜意送給 STAY。」', tag: '2020 · 五星主廚時期', title: '〈神메뉴〉銀白長髮與紅色主廚外套', desc: '精靈感銀白髮色搭配立領紅黑廚師服，與洞窟低音炮形成強烈反差魅力。' },
+        { quote: '「希望我的歌聲能像暖陽一樣，陪伴 STAY 度過每個夜晚。」', tag: '2023 · 學院風時期', title: '〈S-Class〉深色針織開襟衫學院造型', desc: '溫柔乾淨的順毛髮型與書卷氣穿搭，宛如溫暖治癒的音樂系學長。' },
+        { quote: '「忙內 On Top！哥哥們和 STAY 的愛就是我最大的動力！」', tag: '2024 · Chk Chk Boom 時期', title: '〈Chk Chk Boom〉俐落剪裁街頭西裝', desc: '修身短版西裝搭配金屬細框眼鏡，從青澀忙內蛻變為時尚氣場滿分的焦點。' }
+      ]
+    };
+
+    function renderDetail() {
+      const list = MEMBERS[group];
+      const m = list[index];
+      const extra = MEMBER_EXTRAS[group][index];
+      const isTwice = group === 'twice';
+
+      // Group toggle buttons
+      document.getElementById('sw-twice').className = isTwice
+        ? 'px-gutter-sm py-gutter-xs rounded-full bg-twice-magenta text-on-twice-magenta font-label text-label-sm'
+        : 'px-gutter-sm py-gutter-xs rounded-full bg-surface text-on-surface border border-outline-variant font-label text-label-sm';
+      document.getElementById('sw-skz').className = !isTwice
+        ? 'px-gutter-sm py-gutter-xs rounded-full bg-skz-red text-on-skz-red font-label text-label-sm'
+        : 'px-gutter-sm py-gutter-xs rounded-full bg-surface text-on-surface border border-outline-variant font-label text-label-sm';
+
+      // Chips
+      document.getElementById('detail-member-chips').innerHTML = list.map((item, idx) => {
+        const shortName = item.name.split(' ')[0];
+        const active = idx === index;
+        const cls = active
+          ? (isTwice ? 'px-gutter-sm py-gutter-xs rounded-full bg-twice-magenta text-on-twice-magenta font-label text-label-sm' : 'px-gutter-sm py-gutter-xs rounded-full bg-skz-red text-on-skz-red font-label text-label-sm')
+          : 'px-gutter-sm py-gutter-xs rounded-full bg-surface text-on-surface border border-outline-variant font-label text-label-sm';
+        return `<button type="button" onclick="selectDetailMember(${idx})" class="${cls}">${shortName}</button>`;
+      }).join('');
+
+      // Header & Hero
+      document.getElementById('hdr-title').textContent = m.name;
+      const hero = document.getElementById('detail-hero');
+      hero.className = isTwice
+        ? 'bg-twice-apricot text-on-twice-apricot rounded-lg overflow-hidden border border-outline-variant'
+        : 'bg-skz-black text-on-skz-black rounded-lg overflow-hidden border border-outline-variant';
+
+      const heroImg = document.getElementById('hero-group-img');
+      heroImg.src = isTwice ? 'https://lh3.googleusercontent.com/aida/ALJJyrALfBhxiYRg1gUDN4UgUbDoix8AWQh0fmiYmNXMgFrCZkRqarvymOD67VW1QAjud97r1YaHJ6UtnNVcp1ZGids27F6SljK3ynq_D3_rhbU5rRrZQq43HAHE9H5O_jlbqebtUTQDm4F2kAbQd418EagIURVpvqv7vo0nqeIQJ2JKzFv24Jl43pO6jESefCTxD45xE_nQFAExjG_WZYcFDn1bLKlwUsoQrbOAOkVu5CrV0pyTTiSd1ZFZ_Yc' : 'https://lh3.googleusercontent.com/aida/ALJJyrA1tPtdeBYwdtAHRZA_A__7RoED8jtzqvXcub6Jz0x8xpE3MDfUnLsMBJiwot7vLT7pWqmJ2sCwRc1BZBsL1YuVTESWj-kgbFhH9-afyJBZgw0AS7FBQ3HPZ78w53emviTIHf_8dM0ych3yDK89uYaMxz7FStXwxC7OC-ol42qu3A8XHAnBOuBcTUiUhvLEm-r1Ns23hG6-vCrFWnIuS-xyO2slgwGc24ojUOG5wlFVF8vGbIerDQn3rzd4';
+      heroImg.alt = isTwice ? 'TWICE 團體合照' : 'Stray Kids 團體合照';
+      heroImg.className = isTwice ? 'w-full h-36 object-cover object-top' : 'w-full h-36 object-cover object-center';
+
+      document.getElementById('d-group-badge').textContent = `${isTwice ? 'TWICE' : 'STRAY KIDS'} · NO.${index + 1}`;
+      const rolePill = document.getElementById('d-role-pill');
+      rolePill.textContent = m.roleShort;
+      rolePill.className = isTwice
+        ? 'px-gutter-sm py-gutter-xs rounded-full bg-twice-magenta text-on-twice-magenta font-label text-label-sm'
+        : 'px-gutter-sm py-gutter-xs rounded-full bg-skz-red text-on-skz-red font-label text-label-sm';
+
+      const PHOTO_POS = {
+        twice: ['0% 0%', '50% 0%', '100% 0%', '0% 50%', '50% 50%', '100% 50%', '0% 100%', '50% 100%', '100% 100%'],
+        skz: ['0% 0%', '33.33% 0%', '66.67% 0%', '100% 0%', '0% 100%', '33.33% 100%', '66.67% 100%', '100% 100%']
+      };
+      const dPhoto = document.getElementById('d-photo-crop');
+      dPhoto.style.backgroundImage = isTwice ? "url('https://lh3.googleusercontent.com/aida/ALJJyrCCtLJRC2Ixk2HLHhQCgT2d7dG0YS9DunqfA2-1AqtC0WRMrDxnveYVdn_9pOYiM8vdk3hiUl79vvU6E6HPra1r2VHmsdJfZ3SNYua03im6lQWeWmcdDAfJ8P70Rot6h6yMk-BcOslYvxKo7-xrsmkC_s5O9JtCRgsdOlpiYxUSddSg4MOOsV3SffHe4PFTNqbHDbXnEqvJ37fdnUqgumKnl5MOg5jJ03fp-y08iDiBtD3aVIsf6EsT3amk')" : "url('https://lh3.googleusercontent.com/aida/ALJJyrA_bDzAB03kGt_jH2Nd2-fGRAUrhXH3XoTenYuvIUTU63LldnKusXTnc7SAfhti5X0jqDvGrNvYe_Fc-ZoTGAiRWzsQnjgybBD9YA6B9srCzaOBiZlHX_8sVJLYOAU0P96g27XKAT5s1b6-VsD5HyaN1yOVtHG34Df5ulbkAQ9GZiqBEjTRktYsJl1IqOD-AaqWBrvJflx0iCYBVslRGhV9Op9jeTAqytEmMnC4yM2R370ixMqbCFrGT9E')";
+      dPhoto.style.backgroundSize = isTwice ? '300% 300%' : '400% 200%';
+      dPhoto.style.backgroundPosition = PHOTO_POS[group][index];
+
+      document.getElementById('d-name').textContent = m.name;
+      document.getElementById('d-kr-name').textContent = m.kr;
+
+      // Virtual Character Spotlight (Cropped from official mascot sheet)
+      document.getElementById('d-mascot-type').textContent = isTwice ? '代表虛擬人物 · LOVELY' : '代表虛擬人物 · SKZOO';
+      document.getElementById('d-mascot-color').textContent = m.mascotColor;
+      document.getElementById('d-mascot-name').textContent = m.mascot;
+      document.getElementById('d-mascot-desc').textContent = m.mascotDesc;
+
+      const cropEl = document.getElementById('d-mascot-crop');
+      cropEl.style.backgroundImage = isTwice ? "url('https://lh3.googleusercontent.com/aida/ALJJyrDmnGmf4snRHj7HGlWBTAhF7wXeyy2Vyp7RfBrp3Sj0iBTs3hd-lSkyn_2pLh3z--RS2prRcaKRvG1ACgreQBcLB0kbJE6DSsHXN919XEQt1YspbzFGRySU6HAcizTaZSDSav8LoekI8EV-NEnHbB7FymBxpJt6FNohsu6Zr-Jb6K45hk5W0cmv4_R0h-_QAbsCq5AbabLlxIaL4oObeUzYVSQlIG5UadWeUnks4uKywJiiF7bGWRKQx47H')" : "url('https://lh3.googleusercontent.com/aida/ALJJyrAvo4035P7wL7bv5iChnLISz-MKVcPO_p_FUfz3hYwCNxTl0dzK2XEzBSK0ma8IJyuBTFiDkRVHWAokvLfwH1exnk0Og1jE4zii-8P-Ca71jklPLUnH8yOarOdc2y4pJhos3bqQ0cjPL__GuFPouwxUguTR2z7H-eo68bYca_LHxvpzNXb4F3R_U1PN9nQXAPI5bAgwcGMmNojnjUTIOWS8c6CZaqqT9YzHGR6R5x2g83k-IU5kRDB3SThO')";
+      cropEl.style.backgroundSize = isTwice ? '300% 300%' : '400% 270%';
+      cropEl.style.backgroundPosition = m.cropPos;
+
+      const lsLink = document.getElementById('d-lightstick-link');
+      lsLink.href = isTwice
+        ? `../lightstick-sim/LightstickSimulator.html?group=twice&member=${index}`
+        : '../lightstick-sim/LightstickSimulator.html?group=skz';
+      lsLink.className = isTwice
+        ? 'mt-gutter-xs self-start inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-twice-apricot text-on-twice-apricot font-label text-label-sm'
+        : 'mt-gutter-xs self-start inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-skz-black text-on-skz-black font-label text-label-sm';
+      lsLink.querySelector('span:last-child').textContent = isTwice ? '查看專屬應援色手燈' : '查看 Nachimbong 手燈';
+
+      // Bio Grid
+      document.getElementById('d-birth').textContent = m.birth;
+      document.getElementById('d-nation').textContent = m.nation;
+      document.getElementById('d-role-full').textContent = m.roleFull;
+      document.getElementById('d-likes').textContent = m.likes;
+
+      // Cute Handwritten-Style Quote Card
+      const quoteCard = document.getElementById('d-quote-card');
+      quoteCard.className = isTwice
+        ? 'p-gutter-lg rounded-lg border-2 border-dashed border-twice-magenta bg-primary-container text-on-primary-container flex flex-col gap-gutter-sm'
+        : 'p-gutter-lg rounded-lg border-2 border-dashed border-skz-red bg-tertiary-container text-on-tertiary-container flex flex-col gap-gutter-sm';
+      document.getElementById('d-quote-badge').innerHTML = isTwice
+        ? '<span class="material-symbols-outlined text-body-sm text-primary" aria-hidden="true">favorite</span><span>給 ONCE 的悄悄話</span>'
+        : '<span class="material-symbols-outlined text-body-sm text-tertiary" aria-hidden="true">favorite</span><span>給 STAY 的悄悄話</span>';
+      document.getElementById('d-quote-text').textContent = extra.quote;
+      document.getElementById('d-quote-sign').textContent = '— ' + m.name;
+
+      // Recommended Fancam / Iconic Stage
+      const fancamTag = document.getElementById('d-fancam-tag');
+      fancamTag.textContent = extra.tag;
+      fancamTag.className = isTwice
+        ? 'px-gutter-sm py-gutter-xs rounded-full bg-twice-apricot text-on-twice-apricot font-label text-label-sm'
+        : 'px-gutter-sm py-gutter-xs rounded-full bg-skz-black text-on-skz-black font-label text-label-sm';
+      document.getElementById('d-fancam-img').src = isTwice ? 'https://lh3.googleusercontent.com/aida/ALJJyrAZHYtQ17tYfCm78kKREZgyx_6xwY0kbMOP1_eiWHBVYn-2W3JZTXHdH5X0wylK0dlpuQR2aLXuWGSkNYnmQos6Ejt_9PlZ0mNtTnAp7a6GsOd3zhZ7AKlgoJ6hOE-8cyADO24uHzhwMHZ4C7DqT65672adNZLRG44arVTuBAB9vli1mUbZA1Y7pY08jJ7p1bxCNx3egTnljpy-5Pmfv2_hMhpb0_uQfv3KDxNmBOAZmlABf6o-enqfeqQm0j0GFsSaE9I' : 'https://lh3.googleusercontent.com/aida/ALJJyrAliME98zd1c47hk1eAJpmZ0eaW1z6H2F0rW2HuQ5HA2B7-qsjt08jiLHnxZBszcS8y10NCsN4snRiD6Rg6-N7taJZWePBMoaoUdRUxOSE7LpP830hTN-vsXvszSWXdyoteJdVf7ju7VkVP7XJi7K1M1YhoIjYm8W3N4kRr1raMNzX_oJV5B_gkO41bRkm8vAQw3s2gvr9TayofmZANYPihJyT1W8zlM-JCY26c3Q6fNQHpn9d9IAhdeNoWuylRJD_0';
+      document.getElementById('d-fancam-title').textContent = extra.title;
+      document.getElementById('d-fancam-desc').textContent = extra.desc;
+
+      // Viral & Timeline
+      const viralBox = document.getElementById('d-viral-box');
+      viralBox.className = isTwice
+        ? 'p-gutter-md rounded-lg bg-secondary-container text-on-secondary-container flex flex-col gap-gutter-xs'
+        : 'p-gutter-md rounded-lg bg-skz-black text-on-skz-black flex flex-col gap-gutter-xs';
+      document.getElementById('d-viral').textContent = m.viral;
+
+      const tl = document.getElementById('d-timeline');
+      tl.className = isTwice
+        ? 'flex flex-col border-l-2 border-twice-magenta pl-gutter-lg gap-gutter-md ml-gutter-sm'
+        : 'flex flex-col border-l-2 border-skz-red pl-gutter-lg gap-gutter-md ml-gutter-sm';
+      tl.innerHTML = m.timeline.map(item => `
+        <li class="flex flex-col gap-gutter-xs">
+          <span class="self-start px-gutter-sm py-gutter-xs rounded-full font-label text-label-sm tabular-nums ${isTwice ? 'bg-twice-apricot text-on-twice-apricot' : 'bg-skz-black text-on-skz-black'}">${item.y}</span>
+          <p class="font-body text-body-md text-on-surface">${item.t}</p>
+        </li>
+      `).join('');
+
+      const backBtn = document.querySelector('a[aria-label="返回成員總覽"]');
+      if (backBtn) backBtn.setAttribute('href', `../member-profiles/MemberProfilesMascots.html?group=${group}`);
+      document.querySelectorAll('nav a').forEach(a => {
+        const base = a.getAttribute('href').split('?')[0];
+        a.setAttribute('href', `${base}?group=${group}`);
+      });
+    }
+
+    initFromParams();
+    renderDetail();
+  </script>
+
+
+</body></html>

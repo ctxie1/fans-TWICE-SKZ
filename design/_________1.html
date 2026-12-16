@@ -1,0 +1,488 @@
+<!DOCTYPE html><html lang="zh-Hant"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>雙團入坑首頁總覽 — ONCE &amp; STAY</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="6e3830b1ae86521b===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'twice-magenta': '#FF5FA2',
+        'on-twice-magenta': '#1B0010',
+        'twice-apricot': '#FCC89B',
+        'on-twice-apricot': '#2D1600',
+        'skz-red': '#D91E2A',
+        'on-skz-red': '#FFFFFF',
+        'skz-black': '#141418',
+        'on-skz-black': '#FFFFFF',
+        'skz-white': '#FFFFFF',
+        'on-skz-white': '#141418',
+        'primary': '#B11E66',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#FFD9E3',
+        'on-primary-container': '#3E001F',
+        'secondary': '#7D5632',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FFEEE1',
+        'on-secondary-container': '#2D1600',
+        'tertiary': '#C0001C',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#FFDAD7',
+        'on-tertiary-container': '#410004',
+        'surface': '#FFFBFF',
+        'surface-container-low': '#F7F3F7',
+        'surface-container': '#ECE7EE',
+        'on-surface': '#1B1B1F',
+        'on-surface-variant': '#47464B',
+        'outline': '#78767B',
+        'outline-variant': '#D4CFD6',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '8px',
+        'DEFAULT': '14px',
+        'md': '18px',
+        'lg': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Nunito"', 'sans-serif'],
+        'headline': ['"Nunito"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['22px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'headline-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800&amp;family=Plus+Jakarta+Sans:wght@400;600;700&amp;family=Spline+Sans+Mono:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface">
+  <div class="min-h-screen w-full bg-surface text-on-surface flex flex-col pb-24">
+
+    <!-- Shared Top App Bar -->
+    <header class="sticky top-0 z-30 bg-surface border-b border-outline-variant px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <span id="hdr-dot-twice" class="inline-block w-3 h-3 rounded-full bg-twice-magenta" aria-hidden="true"></span>
+        <span id="hdr-dot-skz" class="inline-block w-3 h-3 rounded-full bg-skz-red" aria-hidden="true"></span>
+        <span id="hdr-brand-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface tracking-tight">ONCE × STAY</span>
+      </div>
+      <div role="tablist" aria-label="焦點團體切換" class="inline-flex p-gutter-xs bg-surface-container-low rounded-full border border-outline-variant">
+        <button type="button" role="tab" aria-selected="true" id="home-tab-all" onclick="switchHomeFocus(&#39;all&#39;)" class="px-gutter-md py-gutter-xs rounded-full bg-skz-black text-on-skz-black font-label text-label-sm transition-colors duration-state-change">雙團</button>
+        <button type="button" role="tab" aria-selected="false" id="home-tab-twice" onclick="switchHomeFocus(&#39;twice&#39;)" class="px-gutter-md py-gutter-xs rounded-full text-on-surface-variant font-label text-label-sm transition-colors duration-state-change">TWICE</button>
+        <button type="button" role="tab" aria-selected="false" id="home-tab-skz" onclick="switchHomeFocus(&#39;skz&#39;)" class="px-gutter-md py-gutter-xs rounded-full text-on-surface-variant font-label text-label-sm transition-colors duration-state-change">SKZ</button>
+      </div>
+    </header>
+
+    <main class="flex-1 flex flex-col">
+
+      <!-- Hero Dual-Group / Single-Group Cute Rounded Bento -->
+      <section id="hero-bento-grid" aria-label="入坑歡迎看板" class="px-gutter-lg pt-gutter-lg grid grid-cols-2 gap-gutter-md">
+        <!-- TWICE Half -->
+        <a href="../lightstick-sim/LightstickSimulator.html?group=twice&amp;color=official" id="hero-twice-block" class="flex flex-col justify-between bg-twice-apricot text-on-twice-apricot p-gutter-md gap-gutter-sm rounded-lg transition-all duration-state-change">
+          <div class="flex flex-wrap items-center justify-between gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase">2015.10.20 出道</span>
+            <span class="px-gutter-sm py-gutter-xs rounded-full bg-twice-magenta text-on-twice-magenta font-label text-label-sm">粉絲名 ONCE</span>
+          </div>
+          <div class="bg-surface p-gutter-xs rounded-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDwY4YY5SpTjBaHqMh8SRtMk-6sIqBNcjZ-J6sM6Lt9cdd7R3x2Rarb75hkeXzC9-hy9xFpQwhzMeyu8OWHzr7pa3EvQkKV1WmFzFh1mftQtKgtC__kh0_5saTPez93BQrtA1PtvFSgXo2Ofw_CBTRv8l3sxaKDeF4wh7e72Z1zzkc7xdFSALgRy3hpUahC-ioKkHhW1B9znmPY4koJZ9qX1QGWbXD3OtEKAve54f4jHFUsJj0sQel-hKk" alt="TWICE 官方手燈 CANDYBONG ∞" class="w-full aspect-square object-cover rounded-sm" data-stitch-original-src="ac13e1083e69c72e===../../uploads/image-5fafc4.png">
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <h1 data-design-text-token="headline-md" class="font-headline text-headline-md">TWICE (트와이스)</h1>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm">點我看 Candybong ∞ 應援色 →</p>
+          </div>
+        </a>
+
+        <!-- Stray Kids Half -->
+        <a href="../lightstick-sim/LightstickSimulator.html?group=skz&amp;color=redwhite" id="hero-skz-block" class="flex flex-col justify-between bg-skz-black text-on-skz-black p-gutter-md gap-gutter-sm rounded-lg transition-all duration-state-change">
+          <div class="flex flex-wrap items-center justify-between gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase">2018.03.25 出道</span>
+            <span class="px-gutter-sm py-gutter-xs rounded-full bg-skz-red text-on-skz-red font-label text-label-sm">粉絲名 STAY</span>
+          </div>
+          <div class="bg-surface p-gutter-xs rounded-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBtCBrBazrtQAqJpx8-lt8XqwDjFaADta1Ow5hrINr7-SJ09suJNuX7b44qgtW4j9VITsvWds5JhHhJk3Pc0GSSGSXxoqkZBfGSmZkvYee8ngXZOavLaHurDgttlFXC9-aGKbpgxjRgL4IkUKlUrwk5xM1bIco_oMCufVBLNg9PLCgA67XszHv8eAI306ptUDHBYAigxhXNYDUoUoGZP_l4UX3cYkP9FaaVou_Pw3nh3K3hvKbX9YDNmZ_R" alt="Stray Kids 官方手燈 Nachimbong v2" class="w-full aspect-square object-cover rounded-sm" data-stitch-original-src="d457ea0b63181f89===../../uploads/image-a6e6d6.png">
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md">Stray Kids</h2>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm">點我看 Nachimbong v2 應援色 →</p>
+          </div>
+        </a>
+      </section>
+
+      <!-- Bento Quick Jump -->
+      <section class="px-gutter-lg py-gutter-lg flex flex-col gap-gutter-md">
+        <!-- Full-width Quick Jump Tile: Members -->
+        <a id="bento-members-link" href="../member-profiles/MemberProfilesMascots.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="flex items-center justify-between p-gutter-md bg-surface-container-low text-on-surface border border-outline-variant rounded-lg hover:bg-surface-container gap-gutter-md">
+          <div class="flex items-center gap-gutter-md">
+            <img id="bento-members-img" src="https://lh3.googleusercontent.com/aida/ALJJyrDmnGmf4snRHj7HGlWBTAhF7wXeyy2Vyp7RfBrp3Sj0iBTs3hd-lSkyn_2pLh3z--RS2prRcaKRvG1ACgreQBcLB0kbJE6DSsHXN919XEQt1YspbzFGRySU6HAcizTaZSDSav8LoekI8EV-NEnHbB7FymBxpJt6FNohsu6Zr-Jb6K45hk5W0cmv4_R0h-_QAbsCq5AbabLlxIaL4oObeUzYVSQlIG5UadWeUnks4uKywJiiF7bGWRKQx47H" alt="代表虛擬角色可愛圖鑑" class="w-16 h-12 object-cover rounded-sm border border-outline-variant bg-surface shrink-0" data-stitch-original-src="59b41b74412c6d1b===../../uploads/image-6e8d26.png">
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 id="bento-members-title" data-design-text-token="title-md" class="font-title text-title-md">成員 &amp; 虛擬角色</h3>
+              <p id="bento-members-sub" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">LOVELY × SKZOO 17 位全圖鑑</p>
+            </div>
+          </div>
+          <span class="material-symbols-outlined text-on-surface-variant text-title-md shrink-0">arrow_forward</span>
+        </a>
+
+        <!-- Asymmetric Bento Row: Hit Songs + History/Albums -->
+        <div class="grid grid-cols-2 gap-gutter-md items-stretch">
+          <a id="bento-fanchant-link" href="../discography-fanchant/DiscographyFanchant.html?tab=hits" class="flex flex-col justify-between p-gutter-md bg-skz-red text-on-skz-red rounded-lg gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrATBNf5AgneGI4pxnqgFxRFBPJ8IGN-KwrH07n-2VElNO3QxV5LlkThx_VrYLJyDm5xl6fsLqN3hIFY8Zk5TloqODxNURm0L9XTBr76D17yQySMdbPKDWqQqnnMO8f9xCRRKpB2s6mPBTjRwdBSjQjeTGz01Nxdns7VLiPK9US64PrykaD4Gq4-CqJfJUz9TCZLMMuOjNPv_cviHP10Pss00VJoqVsdspmEz4uc6a_nhz75ZiHC_tH0ZLQrc1Jjn-r1" alt="熱門歌曲插畫" class="w-11 h-11 rounded-md object-cover bg-surface" data-stitch-original-src="49456de0ca1e6445===../../images/fanchant_megaphone_cute.jpg">
+              <span class="material-symbols-outlined text-title-md">arrow_forward</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="headline-md" class="font-headline text-headline-md">熱門歌單推薦</h3>
+              <p id="bento-fanchant-sub" data-design-text-token="body-sm" class="font-body text-body-sm">雙團入坑必聽主打</p>
+            </div>
+          </a>
+
+          <div class="grid grid-rows-2 gap-gutter-md">
+            <a id="bento-history-link" href="../group-history/GroupHistoryAwards.html" class="flex items-center justify-between gap-gutter-sm p-gutter-md bg-surface-container-low border border-outline-variant rounded-lg hover:bg-surface-container">
+              <div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md">經歷與獲獎</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">年份大事記</p>
+              </div>
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDfe1L74feKwHnVYZ9N-h6qwGh_VBfO3iqhqEa-EutnPRwIH7lNF_0OeBjWoDm9DNNfn9Nq61d-jd-jwR6O1JvktCah0gFRiJvq-k1hQaPpgqicg_fguGkRYrZZB3s3-9SiZLxPk-RBFn2arIFeffMLjqgG8l3lmBFmAW3MsMI3KQRwjzX5Qh8zyABUwap_cXicGS37qjRq1MjDz-qJoPPYBu_WG0qOfDUFeDxBTIbH-qvwrMKz9AS-tAgwAJ7BB9k" alt="演唱會應援海" class="w-11 h-11 rounded-md object-cover shrink-0" data-stitch-original-src="ffbd32fbb22fd6f2===../../images/concert_cheering_crowd.jpg">
+            </a>
+            <a id="bento-albums-link" href="../discography-fanchant/DiscographyFanchant.html#albums" class="flex items-center justify-between gap-gutter-sm p-gutter-md bg-secondary-container text-on-secondary-container rounded-lg">
+              <div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md">歷年專輯排序</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm">點看曲目與歌詞</p>
+              </div>
+              <img id="bento-albums-img" src="https://lh3.googleusercontent.com/aida/ALJJyrDG42rr_yOF7E8-gS-Q7bEN5WmYlqJ_bqI5vAjYa58dAYDGqhM_aUV7yCOALyxylsBfmy8M7D6k96y8ABoOew9LqrJxRtgaxsmlemy9AMsCpg1T06Et1r6o-hyIz8-PWNcdgSA0g5s3h122RdohrORavFdf8hdoBS-bK2AZamsBKLYKIs5HBC6Vd2xTMfxJ_DIshkzMfxscjNWbaO8U_gmdNaveSo-UnqrzAJm-LAy3u_pp-qs_5jRjATmxdP9ho6N1" alt="可愛黑膠唱片插畫" class="w-11 h-11 rounded-full object-cover shrink-0" data-stitch-original-src="1624e91d15025814===../../images/twice_album_cover_cute.jpg">
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Newcomer Onboarding Checklist / Viral Highlights -->
+      <section class="px-gutter-lg pb-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between pb-gutter-xs">
+          <h2 id="highlights-heading" data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">入坑必看 · 出圈名場面</h2>
+          <span id="highlights-count" data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant tabular-nums">4 精選</span>
+        </div>
+
+        <div id="highlights-list" class="flex flex-col divide-y divide-outline-variant border border-outline-variant rounded-lg bg-surface overflow-hidden">
+          <!-- Row 1: TWICE Sana -->
+          <div data-group="twice" data-default="true" class="flex flex-col gap-gutter-sm p-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <div class="w-11 h-11 rounded-full bg-no-repeat shrink-0 border-2 border-twice-apricot bg-surface" style="background-image: url(&#39;https://lh3.googleusercontent.com/aida/ALJJyrCCtLJRC2Ixk2HLHhQCgT2d7dG0YS9DunqfA2-1AqtC0WRMrDxnveYVdn_9pOYiM8vdk3hiUl79vvU6E6HPra1r2VHmsdJfZ3SNYua03im6lQWeWmcdDAfJ8P70Rot6h6yMk-BcOslYvxKo7-xrsmkC_s5O9JtCRgsdOlpiYxUSddSg4MOOsV3SffHe4PFTNqbHDbXnEqvJ37fdnUqgumKnl5MOg5jJ03fp-y08iDiBtD3aVIsf6EsT3amk&#39;); background-size: 300% 300%; background-position: 0% 50%;" role="img" aria-label="TWICE Sana 真實照片" data-stitch-original-style="a489edfb49041564===../../uploads/image-0a50e1.png"></div>
+              <div class="flex flex-col">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Sana「Shy Shy Shy」席捲全韓</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">2016《CHEER UP》音源年冠・國民級撒嬌名場面</span>
+              </div>
+            </div>
+            <div class="flex flex-wrap gap-gutter-xs pl-14">
+              <a href="../discography-fanchant/DiscographyFanchant.html?group=twice&amp;tab=hits" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-twice-apricot text-on-twice-apricot font-label text-label-sm">〈CHEER UP〉歌曲故事 →</a>
+            </div>
+          </div>
+
+          <!-- Row 2: Stray Kids Felix -->
+          <div data-group="skz" data-default="true" class="flex flex-col gap-gutter-sm p-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <div class="w-11 h-11 rounded-full bg-no-repeat shrink-0 border-2 border-skz-black bg-surface" style="background-image: url(&#39;https://lh3.googleusercontent.com/aida/ALJJyrA_bDzAB03kGt_jH2Nd2-fGRAUrhXH3XoTenYuvIUTU63LldnKusXTnc7SAfhti5X0jqDvGrNvYe_Fc-ZoTGAiRWzsQnjgybBD9YA6B9srCzaOBiZlHX_8sVJLYOAU0P96g27XKAT5s1b6-VsD5HyaN1yOVtHG34Df5ulbkAQ9GZiqBEjTRktYsJl1IqOD-AaqWBrvJflx0iCYBVslRGhV9Op9jeTAqytEmMnC4yM2R370ixMqbCFrGT9E&#39;); background-size: 400% 200%; background-position: 33.33% 100%;" role="img" aria-label="Stray Kids Felix 真實照片" data-stitch-original-style="efa4909f8ac912c8===../../uploads/image-8ff0c4.png"></div>
+              <div class="flex flex-col">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Felix 低音砲「Cooking like a chef」</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">2020《神메뉴》五秒洞窟低音出圈・麻辣曲風代表</span>
+              </div>
+            </div>
+            <div class="flex flex-wrap gap-gutter-xs pl-14">
+              <a href="../discography-fanchant/DiscographyFanchant.html?group=skz&amp;tab=hits" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-skz-black text-on-skz-black font-label text-label-sm">〈神메뉴〉歌曲故事 →</a>
+            </div>
+          </div>
+
+          <!-- Row 3: TWICE Candybong & LOVELY -->
+          <div data-group="twice" data-default="true" class="flex flex-col gap-gutter-sm p-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-twice-magenta text-on-twice-magenta font-label text-label-sm shrink-0">TW</span>
+              <div class="flex flex-col">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Candybong 應援海與九色 LOVELY</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">日本巨蛋與北美體育場完售紀錄的粉杏海洋</span>
+              </div>
+            </div>
+            <div class="flex flex-wrap gap-gutter-xs pl-12">
+              <a href="../lightstick-sim/LightstickSimulator.html?group=twice&amp;color=official" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-twice-magenta text-on-twice-magenta font-label text-label-sm">官方手燈展示 →</a>
+              <a href="../member-profiles/MemberProfilesMascots.html?group=twice" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-surface-container-low border border-outline-variant text-on-surface font-label text-label-sm">LOVELY 圖鑑 →</a>
+            </div>
+          </div>
+
+          <!-- Row 4: Stray Kids 3RACHA -->
+          <div data-group="skz" data-default="true" class="flex flex-col gap-gutter-sm p-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-skz-red text-on-skz-red font-label text-label-sm shrink-0">SKZ</span>
+              <div class="flex flex-col">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">3RACHA 自作曲 × Billboard 200 連冠</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">從《MANIAC》到《樂-STAR》《ATE》全球霸榜</span>
+              </div>
+            </div>
+            <div class="flex flex-wrap gap-gutter-xs pl-12">
+              <a href="../discography-fanchant/DiscographyFanchant.html?group=skz&amp;tab=albums" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-skz-red text-on-skz-red font-label text-label-sm">歷年專輯排序 →</a>
+              <a href="../discography-fanchant/DiscographyFanchant.html?group=skz&amp;tab=hits" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-surface-container-low border border-outline-variant text-on-surface font-label text-label-sm">熱門歌曲精選 →</a>
+            </div>
+          </div>
+
+          <!-- Row 5 (TWICE single-group extra): MISAMO & Nissan Stadium -->
+          <div data-group="twice" data-default="false" class="flex flex-col gap-gutter-sm p-gutter-md hidden">
+            <div class="flex items-center gap-gutter-md">
+              <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-twice-apricot text-on-twice-apricot font-label text-label-sm shrink-0">9★</span>
+              <div class="flex flex-col">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">全員續約 &amp; 首登日本日產體育場</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">2024《With YOU-th》Billboard 200 冠軍與 MISAMO 小分隊</span>
+              </div>
+            </div>
+            <div class="flex flex-wrap gap-gutter-xs pl-12">
+              <a href="../group-history/GroupHistoryAwards.html?group=twice" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-twice-apricot text-on-twice-apricot font-label text-label-sm">查看 TWICE 大事記 →</a>
+            </div>
+          </div>
+
+          <!-- Row 6 (SKZ single-group extra): Nachimbong & SKZOO -->
+          <div data-group="skz" data-default="false" class="flex flex-col gap-gutter-sm p-gutter-md hidden">
+            <div class="flex items-center gap-gutter-md">
+              <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-skz-black text-on-skz-black font-label text-label-sm shrink-0">8★</span>
+              <div class="flex flex-col">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Nachimbong 羅盤海與八隻 SKZOO</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Lollapalooza 壓軸演出與八位成員專屬動物角色全圖鑑</span>
+              </div>
+            </div>
+            <div class="flex flex-wrap gap-gutter-xs pl-12">
+              <a href="../lightstick-sim/LightstickSimulator.html?group=skz&amp;color=redwhite" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-skz-red text-on-skz-red font-label text-label-sm">官方手燈展示 →</a>
+              <a href="../member-profiles/MemberProfilesMascots.html?group=skz" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-surface-container-low border border-outline-variant text-on-surface font-label text-label-sm">SKZOO 圖鑑 →</a>
+            </div>
+          </div>
+        </div>
+        <div class="pt-gutter-xs text-center">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant tabular-nums">資料收錄更新至 2024 年 · TWICE &amp; Stray Kids 歷年專輯與大事記</span>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Shared Bottom Navigation Bar -->
+    <nav aria-label="主要導覽" class="fixed bottom-0 inset-x-0 z-40 bg-surface border-t border-outline-variant">
+      <div class="grid grid-cols-4 h-16">
+        <a href="../home-overview/DualGroupHome.html" aria-current="page" class="flex flex-col items-center justify-center gap-gutter-xs text-primary">
+          <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;">home</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">總覽</span>
+        </a>
+        <a href="../group-history/GroupHistoryAwards.html" class="flex flex-col items-center justify-center gap-gutter-xs text-on-surface-variant hover:text-on-surface">
+          <span class="material-symbols-outlined text-headline-md">groups</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">團體</span>
+        </a>
+        <a href="../member-profiles/MemberProfilesMascots.html" class="flex flex-col items-center justify-center gap-gutter-xs text-on-surface-variant hover:text-on-surface">
+          <span class="material-symbols-outlined text-headline-md">face</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">成員</span>
+        </a>
+        <a href="../discography-fanchant/DiscographyFanchant.html" class="flex flex-col items-center justify-center gap-gutter-xs text-on-surface-variant hover:text-on-surface">
+          <span class="material-symbols-outlined text-headline-md">album</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">專輯歌單</span>
+        </a>
+      </div>
+    </nav>
+
+  </div>
+
+  <script data-stitch-original-script="59b41b74412c6d1b===../../uploads/image-6e8d26.png|||1624e91d15025814===../../images/twice_album_cover_cute.jpg|||0041b16c2ae3d88b===../../uploads/image-2ce53c.png|||f24c5fc53f166766===../../images/skz_album_cover_cute.jpg|||59b41b74412c6d1b===../../uploads/image-6e8d26.png|||1624e91d15025814===../../images/twice_album_cover_cute.jpg">
+    function switchHomeFocus(focus) {
+      const tabs = {
+        all: document.getElementById('home-tab-all'),
+        twice: document.getElementById('home-tab-twice'),
+        skz: document.getElementById('home-tab-skz')
+      };
+      const heroGrid = document.getElementById('hero-bento-grid');
+      const twiceBlock = document.getElementById('hero-twice-block');
+      const skzBlock = document.getElementById('hero-skz-block');
+      const dotTwice = document.getElementById('hdr-dot-twice');
+      const dotSkz = document.getElementById('hdr-dot-skz');
+      const brandTitle = document.getElementById('hdr-brand-title');
+
+      Object.keys(tabs).forEach(key => {
+        const el = tabs[key];
+        const active = key === focus;
+        el.setAttribute('aria-selected', active ? 'true' : 'false');
+        el.className = active
+          ? (key === 'twice'
+              ? 'px-gutter-md py-gutter-xs rounded-full bg-twice-magenta text-on-twice-magenta font-label text-label-sm transition-colors duration-state-change'
+              : key === 'skz'
+              ? 'px-gutter-md py-gutter-xs rounded-full bg-skz-red text-on-skz-red font-label text-label-sm transition-colors duration-state-change'
+              : 'px-gutter-md py-gutter-xs rounded-full bg-skz-black text-on-skz-black font-label text-label-sm transition-colors duration-state-change')
+          : 'px-gutter-md py-gutter-xs rounded-full text-on-surface-variant font-label text-label-sm transition-colors duration-state-change';
+      });
+
+      const membersImg = document.getElementById('bento-members-img');
+      const membersSub = document.getElementById('bento-members-sub');
+      const fanchantLink = document.getElementById('bento-fanchant-link');
+      const fanchantSub = document.getElementById('bento-fanchant-sub');
+      const albumsImg = document.getElementById('bento-albums-img');
+      const highlightsHeading = document.getElementById('highlights-heading');
+      const highlightsCount = document.getElementById('highlights-count');
+      const rows = document.querySelectorAll('#highlights-list > div[data-group]');
+
+      if (focus === 'twice') {
+        brandTitle.textContent = 'TWICE · ONCE';
+        dotTwice.classList.remove('hidden');
+        dotSkz.classList.add('hidden');
+        heroGrid.className = 'px-gutter-lg pt-gutter-lg grid grid-cols-1 gap-gutter-md';
+        twiceBlock.classList.remove('hidden');
+        skzBlock.classList.add('hidden');
+        membersImg.src = 'https://lh3.googleusercontent.com/aida/ALJJyrDmnGmf4snRHj7HGlWBTAhF7wXeyy2Vyp7RfBrp3Sj0iBTs3hd-lSkyn_2pLh3z--RS2prRcaKRvG1ACgreQBcLB0kbJE6DSsHXN919XEQt1YspbzFGRySU6HAcizTaZSDSav8LoekI8EV-NEnHbB7FymBxpJt6FNohsu6Zr-Jb6K45hk5W0cmv4_R0h-_QAbsCq5AbabLlxIaL4oObeUzYVSQlIG5UadWeUnks4uKywJiiF7bGWRKQx47H';
+        membersSub.textContent = 'TWICE × LOVELY 9 位全圖鑑';
+        fanchantLink.className = 'flex flex-col justify-between p-gutter-md bg-twice-magenta text-on-twice-magenta rounded-lg gap-gutter-sm';
+        fanchantSub.textContent = 'TWICE 入坑必聽主打';
+        albumsImg.src = 'https://lh3.googleusercontent.com/aida/ALJJyrDG42rr_yOF7E8-gS-Q7bEN5WmYlqJ_bqI5vAjYa58dAYDGqhM_aUV7yCOALyxylsBfmy8M7D6k96y8ABoOew9LqrJxRtgaxsmlemy9AMsCpg1T06Et1r6o-hyIz8-PWNcdgSA0g5s3h122RdohrORavFdf8hdoBS-bK2AZamsBKLYKIs5HBC6Vd2xTMfxJ_DIshkzMfxscjNWbaO8U_gmdNaveSo-UnqrzAJm-LAy3u_pp-qs_5jRjATmxdP9ho6N1';
+        highlightsHeading.textContent = 'TWICE 入坑必看 · 名場面';
+        let visibleCount = 0;
+        rows.forEach(r => {
+          const show = r.getAttribute('data-group') === 'twice';
+          r.classList.toggle('hidden', !show);
+          if (show) visibleCount++;
+        });
+        highlightsCount.textContent = `${visibleCount} 精選`;
+      } else if (focus === 'skz') {
+        brandTitle.textContent = 'Stray Kids · STAY';
+        dotTwice.classList.add('hidden');
+        dotSkz.classList.remove('hidden');
+        heroGrid.className = 'px-gutter-lg pt-gutter-lg grid grid-cols-1 gap-gutter-md';
+        skzBlock.classList.remove('hidden');
+        twiceBlock.classList.add('hidden');
+        membersImg.src = 'https://lh3.googleusercontent.com/aida/ALJJyrAvo4035P7wL7bv5iChnLISz-MKVcPO_p_FUfz3hYwCNxTl0dzK2XEzBSK0ma8IJyuBTFiDkRVHWAokvLfwH1exnk0Og1jE4zii-8P-Ca71jklPLUnH8yOarOdc2y4pJhos3bqQ0cjPL__GuFPouwxUguTR2z7H-eo68bYca_LHxvpzNXb4F3R_U1PN9nQXAPI5bAgwcGMmNojnjUTIOWS8c6CZaqqT9YzHGR6R5x2g83k-IU5kRDB3SThO';
+        membersSub.textContent = 'Stray Kids × SKZOO 8 位全圖鑑';
+        fanchantLink.className = 'flex flex-col justify-between p-gutter-md bg-skz-red text-on-skz-red rounded-lg gap-gutter-sm';
+        fanchantSub.textContent = 'Stray Kids 入坑必聽主打';
+        albumsImg.src = 'https://lh3.googleusercontent.com/aida/ALJJyrDLMJYxnEFm9geHmxZ07wfMw02FUcaOhFRWbDHeGA-TVv0FyCLuqg5Z8GCOc-j4ienoAQym38tIMU9B-iaa8CltpC8diYGmeMlPC_U1dpXTBucZqvoy7apEMlCSE--WHrg-apGsnBxReCvVwEeP0ocgVxssww2RzBxMEqFtrJkQtNMqYdJaATjID722-4ME2noPtnCQZi9MtOA76_q7fcvFdD9Q66GEAzzSOBSHPuYVm5FHX1eQamUKWOVqNKwgHg';
+        highlightsHeading.textContent = 'Stray Kids 入坑必看 · 名場面';
+        let visibleCount = 0;
+        rows.forEach(r => {
+          const show = r.getAttribute('data-group') === 'skz';
+          r.classList.toggle('hidden', !show);
+          if (show) visibleCount++;
+        });
+        highlightsCount.textContent = `${visibleCount} 精選`;
+      } else {
+        brandTitle.textContent = 'ONCE × STAY';
+        dotTwice.classList.remove('hidden');
+        dotSkz.classList.remove('hidden');
+        heroGrid.className = 'px-gutter-lg pt-gutter-lg grid grid-cols-2 gap-gutter-md';
+        twiceBlock.classList.remove('hidden');
+        skzBlock.classList.remove('hidden');
+        membersImg.src = 'https://lh3.googleusercontent.com/aida/ALJJyrDmnGmf4snRHj7HGlWBTAhF7wXeyy2Vyp7RfBrp3Sj0iBTs3hd-lSkyn_2pLh3z--RS2prRcaKRvG1ACgreQBcLB0kbJE6DSsHXN919XEQt1YspbzFGRySU6HAcizTaZSDSav8LoekI8EV-NEnHbB7FymBxpJt6FNohsu6Zr-Jb6K45hk5W0cmv4_R0h-_QAbsCq5AbabLlxIaL4oObeUzYVSQlIG5UadWeUnks4uKywJiiF7bGWRKQx47H';
+        membersSub.textContent = 'LOVELY × SKZOO 17 位全圖鑑';
+        fanchantLink.className = 'flex flex-col justify-between p-gutter-md bg-skz-red text-on-skz-red rounded-lg gap-gutter-sm';
+        fanchantSub.textContent = '雙團入坑必聽主打';
+        albumsImg.src = 'https://lh3.googleusercontent.com/aida/ALJJyrDG42rr_yOF7E8-gS-Q7bEN5WmYlqJ_bqI5vAjYa58dAYDGqhM_aUV7yCOALyxylsBfmy8M7D6k96y8ABoOew9LqrJxRtgaxsmlemy9AMsCpg1T06Et1r6o-hyIz8-PWNcdgSA0g5s3h122RdohrORavFdf8hdoBS-bK2AZamsBKLYKIs5HBC6Vd2xTMfxJ_DIshkzMfxscjNWbaO8U_gmdNaveSo-UnqrzAJm-LAy3u_pp-qs_5jRjATmxdP9ho6N1';
+        highlightsHeading.textContent = '入坑必看 · 出圈名場面';
+        let visibleCount = 0;
+        rows.forEach(r => {
+          const show = r.getAttribute('data-default') === 'true';
+          r.classList.toggle('hidden', !show);
+          if (show) visibleCount++;
+        });
+        highlightsCount.textContent = `${visibleCount} 精選`;
+      }
+
+      try {
+        if (focus === 'twice' || focus === 'skz') {
+          localStorage.setItem('onceStayGroup', focus);
+          sessionStorage.setItem('onceStayGroup', focus);
+          window.name = 'onceStayGroup=' + focus;
+          document.cookie = 'onceStayGroup=' + focus + '; path=/; max-age=86400';
+        } else {
+          localStorage.removeItem('onceStayGroup');
+          sessionStorage.removeItem('onceStayGroup');
+          window.name = '';
+          document.cookie = 'onceStayGroup=; path=/; max-age=0';
+        }
+      } catch (e) {}
+      window.__currentHomeFocus = focus;
+
+      const suffix = (focus === 'twice' || focus === 'skz') ? `?group=${focus}` : '';
+      const membersLink = document.getElementById('bento-members-link');
+      const historyLink = document.getElementById('bento-history-link');
+      const albumsLink = document.getElementById('bento-albums-link');
+      if (membersLink) membersLink.setAttribute('href', `../member-profiles/MemberProfilesMascots.html${suffix}`);
+      if (fanchantLink) fanchantLink.setAttribute('href', suffix ? `../discography-fanchant/DiscographyFanchant.html${suffix}&tab=hits` : `../discography-fanchant/DiscographyFanchant.html?tab=hits`);
+      if (historyLink) historyLink.setAttribute('href', `../group-history/GroupHistoryAwards.html${suffix}`);
+      if (albumsLink) albumsLink.setAttribute('href', `../discography-fanchant/DiscographyFanchant.html${suffix}#albums`);
+
+      document.querySelectorAll('nav a').forEach(a => {
+        const base = a.getAttribute('href').split('?')[0].split('#')[0];
+        a.setAttribute('href', `${base}${suffix}`);
+      });
+    }
+
+    document.addEventListener('click', function (ev) {
+      const a = ev.target && ev.target.closest ? ev.target.closest('a[href]') : null;
+      if (!a) return;
+      const g = window.__currentHomeFocus;
+      if (g === 'skz' || g === 'twice') {
+        try {
+          localStorage.setItem('onceStayGroup', g);
+          sessionStorage.setItem('onceStayGroup', g);
+          window.name = 'onceStayGroup=' + g;
+          document.cookie = 'onceStayGroup=' + g + '; path=/; max-age=86400';
+        } catch (e) {}
+      }
+    });
+
+    (function initHomeFromQuery() {
+      try {
+        const p = new URLSearchParams(window.location.search);
+        let g = p.get('group');
+        if (g !== 'skz' && g !== 'twice' && g !== 'all') {
+          g = localStorage.getItem('onceStayGroup') || sessionStorage.getItem('onceStayGroup');
+        }
+        if (g !== 'skz' && g !== 'twice' && g !== 'all' && window.name && window.name.indexOf('onceStayGroup=') === 0) {
+          g = window.name.split('=')[1];
+        }
+        if (g !== 'skz' && g !== 'twice' && g !== 'all') {
+          const cm = document.cookie.match(/(?:^|;\s*)onceStayGroup=(skz|twice)/);
+          if (cm) g = cm[1];
+        }
+        if (g === 'skz' || g === 'twice' || g === 'all') switchHomeFocus(g);
+      } catch (e) {}
+    })();
+  </script>
+
+
+</body></html>
