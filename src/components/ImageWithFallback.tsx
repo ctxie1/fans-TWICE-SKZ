@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 
 interface SafeImageProps {
   src: string;
@@ -9,6 +9,10 @@ interface SafeImageProps {
 
 export function SafeImage({ src, alt, className = '', fallbackLabel }: SafeImageProps) {
   const [failed, setFailed] = useState(false);
+
+  useEffect(() => {
+    setFailed(false);
+  }, [src]);
 
   if (failed) {
     return (
@@ -49,6 +53,35 @@ interface SpriteCropProps {
 }
 
 export function SpriteCrop({ src, size, position, alt, className = '' }: SpriteCropProps) {
+  const [failed, setFailed] = useState(false);
+
+  useEffect(() => {
+    let active = true;
+    setFailed(false);
+    const probe = new Image();
+    probe.onerror = () => {
+      if (active) setFailed(true);
+    };
+    probe.src = src;
+    return () => {
+      active = false;
+    };
+  }, [src]);
+
+  if (failed) {
+    return (
+      <div
+        role="img"
+        aria-label={alt}
+        className={`flex items-center justify-center bg-surface-container text-on-surface-variant ${className}`}
+      >
+        <span className="material-symbols-outlined text-headline-md" aria-hidden="true">
+          image
+        </span>
+      </div>
+    );
+  }
+
   return (
     <div
       role="img"

@@ -1,32 +1,19 @@
+const img = (filename: string) => `${import.meta.env.BASE_URL}images/${filename}`;
+
 export const ASSETS = {
-  twiceCandybong:
-    'https://lh3.googleusercontent.com/aida/ALJJyrDwY4YY5SpTjBaHqMh8SRtMk-6sIqBNcjZ-J6sM6Lt9cdd7R3x2Rarb75hkeXzC9-hy9xFpQwhzMeyu8OWHzr7pa3EvQkKV1WmFzFh1mftQtKgtC__kh0_5saTPez93BQrtA1PtvFSgXo2Ofw_CBTRv8l3sxaKDeF4wh7e72Z1zzkc7xdFSALgRy3hpUahC-ioKkHhW1B9znmPY4koJZ9qX1QGWbXD3OtEKAve54f4jHFUsJj0sQel-hKk',
-  skzNachimbong:
-    'https://lh3.googleusercontent.com/aida/ALJJyrBtCBrBazrtQAqJpx8-lt8XqwDjFaADta1Ow5hrINr7-SJ09suJNuX7b44qgtW4j9VITsvWds5JhHhJk3Pc0GSSGSXxoqkZBfGSmZkvYee8ngXZOavLaHurDgttlFXC9-aGKbpgxjRgL4IkUKlUrwk5xM1bIco_oMCufVBLNg9PLCgA67XszHv8eAI306ptUDHBYAigxhXNYDUoUoGZP_l4UX3cYkP9FaaVou_Pw3nh3K3hvKbX9YDNmZ_R',
-  twiceLovelySheet:
-    'https://lh3.googleusercontent.com/aida/ALJJyrDmnGmf4snRHj7HGlWBTAhF7wXeyy2Vyp7RfBrp3Sj0iBTs3hd-lSkyn_2pLh3z--RS2prRcaKRvG1ACgreQBcLB0kbJE6DSsHXN919XEQt1YspbzFGRySU6HAcizTaZSDSav8LoekI8EV-NEnHbB7FymBxpJt6FNohsu6Zr-Jb6K45hk5W0cmv4_R0h-_QAbsCq5AbabLlxIaL4oObeUzYVSQlIG5UadWeUnks4uKywJiiF7bGWRKQx47H',
-  skzSkzooSheet:
-    'https://lh3.googleusercontent.com/aida/ALJJyrAvo4035P7wL7bv5iChnLISz-MKVcPO_p_FUfz3hYwCNxTl0dzK2XEzBSK0ma8IJyuBTFiDkRVHWAokvLfwH1exnk0Og1jE4zii-8P-Ca71jklPLUnH8yOarOdc2y4pJhos3bqQ0cjPL__GuFPouwxUguTR2z7H-eo68bYca_LHxvpzNXb4F3R_U1PN9nQXAPI5bAgwcGMmNojnjUTIOWS8c6CZaqqT9YzHGR6R5x2g83k-IU5kRDB3SThO',
-  fanchantMegaphone:
-    'https://lh3.googleusercontent.com/aida/ALJJyrATBNf5AgneGI4pxnqgFxRFBPJ8IGN-KwrH07n-2VElNO3QxV5LlkThx_VrYLJyDm5xl6fsLqN3hIFY8Zk5TloqODxNURm0L9XTBr76D17yQySMdbPKDWqQqnnMO8f9xCRRKpB2s6mPBTjRwdBSjQjeTGz01Nxdns7VLiPK9US64PrykaD4Gq4-CqJfJUz9TCZLMMuOjNPv_cviHP10Pss00VJoqVsdspmEz4uc6a_nhz75ZiHC_tH0ZLQrc1Jjn-r1',
-  concertCrowd:
-    'https://lh3.googleusercontent.com/aida/ALJJyrDfe1L74feKwHnVYZ9N-h6qwGh_VBfO3iqhqEa-EutnPRwIH7lNF_0OeBjWoDm9DNNfn9Nq61d-jd-jwR6O1JvktCah0gFRiJvq-k1hQaPpgqicg_fguGkRYrZZB3s3-9SiZLxPk-RBFn2arIFeffMLjqgG8l3lmBFmAW3MsMI3KQRwjzX5Qh8zyABUwap_cXicGS37qjRq1MjDz-qJoPPYBu_WG0qOfDUFeDxBTIbH-qvwrMKz9AS-tAgwAJ7BB9k',
-  twiceAlbumCover:
-    'https://lh3.googleusercontent.com/aida/ALJJyrDG42rr_yOF7E8-gS-Q7bEN5WmYlqJ_bqI5vAjYa58dAYDGqhM_aUV7yCOALyxylsBfmy8M7D6k96y8ABoOew9LqrJxRtgaxsmlemy9AMsCpg1T06Et1r6o-hyIz8-PWNcdgSA0g5s3h122RdohrORavFdf8hdoBS-bK2AZamsBKLYKIs5HBC6Vd2xTMfxJ_DIshkzMfxscjNWbaO8U_gmdNaveSo-UnqrzAJm-LAy3u_pp-qs_5jRjATmxdP9ho6N1',
-  skzAlbumCover:
-    'https://lh3.googleusercontent.com/aida/ALJJyrDLMJYxnEFm9geHmxZ07wfMw02FUcaOhFRWbDHeGA-TVv0FyCLuqg5Z8GCOc-j4ienoAQym38tIMU9B-iaa8CltpC8diYGmeMlPC_U1dpXTBucZqvoy7apEMlCSE--WHrg-apGsnBxReCvVwEeP0ocgVxssww2RzBxMEqFtrJkQtNMqYdJaATjID722-4ME2noPtnCQZi9MtOA76_q7fcvFdD9Q66GEAzzSOBSHPuYVm5FHX1eQamUKWOVqNKwgHg',
-  twicePhotoSheet:
-    'https://lh3.googleusercontent.com/aida/ALJJyrCCtLJRC2Ixk2HLHhQCgT2d7dG0YS9DunqfA2-1AqtC0WRMrDxnveYVdn_9pOYiM8vdk3hiUl79vvU6E6HPra1r2VHmsdJfZ3SNYua03im6lQWeWmcdDAfJ8P70Rot6h6yMk-BcOslYvxKo7-xrsmkC_s5O9JtCRgsdOlpiYxUSddSg4MOOsV3SffHe4PFTNqbHDbXnEqvJ37fdnUqgumKnl5MOg5jJ03fp-y08iDiBtD3aVIsf6EsT3amk',
-  skzPhotoSheet:
-    'https://lh3.googleusercontent.com/aida/ALJJyrA_bDzAB03kGt_jH2Nd2-fGRAUrhXH3XoTenYuvIUTU63LldnKusXTnc7SAfhti5X0jqDvGrNvYe_Fc-ZoTGAiRWzsQnjgybBD9YA6B9srCzaOBiZlHX_8sVJLYOAU0P96g27XKAT5s1b6-VsD5HyaN1yOVtHG34Df5ulbkAQ9GZiqBEjTRktYsJl1IqOD-AaqWBrvJflx0iCYBVslRGhV9Op9jeTAqytEmMnC4yM2R370ixMqbCFrGT9E',
-  twiceGroupPhoto:
-    'https://lh3.googleusercontent.com/aida/ALJJyrALfBhxiYRg1gUDN4UgUbDoix8AWQh0fmiYmNXMgFrCZkRqarvymOD67VW1QAjud97r1YaHJ6UtnNVcp1ZGids27F6SljK3ynq_D3_rhbU5rRrZQq43HAHE9H5O_jlbqebtUTQDm4F2kAbQd418EagIURVpvqv7vo0nqeIQJ2JKzFv24Jl43pO6jESefCTxD45xE_nQFAExjG_WZYcFDn1bLKlwUsoQrbOAOkVu5CrV0pyTTiSd1ZFZ_Yc',
-  skzGroupPhoto:
-    'https://lh3.googleusercontent.com/aida/ALJJyrA1tPtdeBYwdtAHRZA_A__7RoED8jtzqvXcub6Jz0x8xpE3MDfUnLsMBJiwot7vLT7pWqmJ2sCwRc1BZBsL1YuVTESWj-kgbFhH9-afyJBZgw0AS7FBQ3HPZ78w53emviTIHf_8dM0ych3yDK89uYaMxz7FStXwxC7OC-ol42qu3A8XHAnBOuBcTUiUhvLEm-r1Ns23hG6-vCrFWnIuS-xyO2slgwGc24ojUOG5wlFVF8vGbIerDQn3rzd4',
-  twiceStickerBanner:
-    'https://lh3.googleusercontent.com/aida/ALJJyrAZHYtQ17tYfCm78kKREZgyx_6xwY0kbMOP1_eiWHBVYn-2W3JZTXHdH5X0wylK0dlpuQR2aLXuWGSkNYnmQos6Ejt_9PlZ0mNtTnAp7a6GsOd3zhZ7AKlgoJ6hOE-8cyADO24uHzhwMHZ4C7DqT65672adNZLRG44arVTuBAB9vli1mUbZA1Y7pY08jJ7p1bxCNx3egTnljpy-5Pmfv2_hMhpb0_uQfv3KDxNmBOAZmlABf6o-enqfeqQm0j0GFsSaE9I',
-  skzStickerBanner:
-    'https://lh3.googleusercontent.com/aida/ALJJyrAliME98zd1c47hk1eAJpmZ0eaW1z6H2F0rW2HuQ5HA2B7-qsjt08jiLHnxZBszcS8y10NCsN4snRiD6Rg6-N7taJZWePBMoaoUdRUxOSE7LpP830hTN-vsXvszSWXdyoteJdVf7ju7VkVP7XJi7K1M1YhoIjYm8W3N4kRr1raMNzX_oJV5B_gkO41bRkm8vAQw3s2gvr9TayofmZANYPihJyT1W8zlM-JCY26c3Q6fNQHpn9d9IAhdeNoWuylRJD_0',
-  twiceCandybong9Chart:
-    'https://lh3.googleusercontent.com/aida/ALJJyrArBumo3cGi783FB-dAeKmC2BWTqrARK0ul6ydBosuKvzv9xoeMq4Epi58DyC5WILfP2qEaIP6hTcmlsdBmqjCe8vPvR8H33lzTLnzxi5tHK0I6eJCMpmmlEapP4R3VlYnqKJcVBphaqcw9-ZygGK-JTsiQ8sSv1GlO3JwdGSj38qQjbY8LUcISQ46xV7h1Dap5J3qnL6qscMBHRXQDKppziDLglSmwcS48CZWWHkbCh1nJ53pMW2oPT5gE',
+  twiceCandybong: img('twiceCandybong.png'),
+  skzNachimbong: img('skzNachimbong.png'),
+  twiceLovelySheet: img('twiceLovelySheet.png'),
+  skzSkzooSheet: img('skzSkzooSheet.png'),
+  fanchantMegaphone: img('fanchantMegaphone.png'),
+  concertCrowd: img('concertCrowd.png'),
+  twiceAlbumCover: img('twiceAlbumCover.png'),
+  skzAlbumCover: img('skzAlbumCover.png'),
+  twicePhotoSheet: img('twicePhotoSheet.png'),
+  skzPhotoSheet: img('skzPhotoSheet.png'),
+  twiceGroupPhoto: img('twiceGroupPhoto.png'),
+  skzGroupPhoto: img('skzGroupPhoto.png'),
+  twiceStickerBanner: img('twiceStickerBanner.png'),
+  skzStickerBanner: img('skzStickerBanner.png'),
+  twiceCandybong9Chart: img('twiceCandybong9Chart.png'),
 } as const;
